@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 16 16">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+
+      .cls-2 {
+        clip-path: url(#clippath-1);
+      }
+
+      .cls-3 {
+        clip-path: url(#clippath-2);
+      }
+
+      .cls-4 {
+        fill: #fff;
+      }
+
+      .cls-5 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <rect class="cls-1" width="16" height="16"/>
+    </clipPath>
+    <clipPath id="clippath-1">
+      <rect class="cls-1" x="-5" y="-5" width="26" height="26"/>
+    </clipPath>
+    <clipPath id="clippath-2">
+      <rect class="cls-1" x="-5" y="-5" width="26" height="26"/>
+    </clipPath>
+  </defs>
+  <g id="Layer_2" data-name="Layer 2">
+    <g class="cls-5">
+      <g class="cls-2">
+        <g class="cls-3">
+          <image width="55" height="55" transform="translate(-5.28 -5.28) scale(.48)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADcAAAA3CAYAAACo29JGAAAACXBIWXMAABcRAAAXEQHKJvM/AAABKUlEQVRoge3aMW6DMBTG8e9Z9cBAh56gPomFehJ6EAYukpMgxEnCHTowBIkOralDSKc2yff0/pPF5J9sMz1ZlmXBd1PfYupbMFVUDYqqufguIiIJ93F4w+k43Hxzf5EPEWXdnX1bccywvJd2XtciIm7qWxUw4Ov25Tm2N/Zbp+OAefw5KHfHvfxL+WGpw+VPTB0uTyUuXU2VuJThWDMca4ZjzXCsGY41w7FmONYMx5rhWDMca4ZjzXCsGY41w7FmONYMx5rhWFOJS7NgKnEpdTgf4rpWh8vHE10uZc+HiKfX7OTKuoMW4Hao1AGABuDze3d2akD25sq62x2nffR8iLswAJB8xhkA5nEAw4CpDxFF1eyigM2M87XmcXgo6PancS0RkRts5359AknaVw0XRdMmAAAAAElFTkSuQmCC"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="Layer_1" data-name="Layer 1">
+    <path class="cls-4" d="M4.42,3.67h7.15v2.4h-4.75v2.46h-2.4V3.67ZM4.42,9.93h4.76v-2.45h2.4v4.85h-7.16v-2.4Z"/>
+  </g>
+</svg>

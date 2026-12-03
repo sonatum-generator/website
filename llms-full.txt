@@ -1,0 +1,1671 @@
+# SONATUM User Guide
+
+> The user guide of SONATUM 1.6.2, published 1 December 2026, in one file: every chapter, in order. Also as web pages at https://sonatum.ai/docs/, one Markdown file per chapter beside each.
+
+# Quick Start Guide
+
+SONATUM is a **stochastic music generation engine** for contemporary composers. It helps you test musical ideas quickly before committing to notation.
+
+This guide gets you from zero to audible material in under two minutes.
+
+---
+
+## The Fastest Path: Template → Generate → Listen → Export
+
+### 1. Load a Template
+
+**File → Open from Template**
+
+Templates provide ready-to-use instrumentation (e.g., string quartet, wind quintet) with a Generator already bound to a Section and a preset loaded.
+
+Select any template. The Score, instrumentation, and Generator configuration load automatically.
+
+---
+
+### 2. Generate Material
+
+In the **Project Structure** panel (left side), expand **Generators**.
+
+Select the Generator node.
+
+In the Generator's editor panel, click **Generate**.
+
+Wait. Generation happens locally—no network, no cloud. Depending on complexity, this takes a few seconds.
+
+---
+
+### 3. Listen
+
+Press **Play** in the transport controls (or `⇧⌘Space`).
+
+SONATUM's onboard synthesizer renders the Score immediately. No external tools required.
+
+**Evaluate by ear:** Does the process sustain interest? Does density feel right? Does tension build or collapse too early?
+
+---
+
+### 4. Iterate or Refine
+
+**If the material isn't useful yet:**
+
+- Click **Generate** again for a new variant with the same settings (stochastic variation).
+- Or click **Configure** to adjust parameters (density, range, rhythmic profile, envelope curves), then **Generate** again.
+
+**If the material is promising but needs adjustment:**
+
+Use the built-in score editor to retouch pitches, durations, or voicing. Select multiple elements for batch editing. The editor is minimal by design—sufficient for intervention, not for engraving.
+
+---
+
+### 5. Export When Ready
+
+**File → Export → MIDI**
+
+Import into your DAW or notation software and continue working there.
+
+SONATUM's job ends when the material has proven itself.
+
+---
+
+## What's Next?
+
+- Explore the **Multiline Generator**'s envelope editor for time-evolving parameters.
+- Try multiple Generators bound to different Sections for structural contrast.
+- Read the full user guide for deeper control over harmonic constraints, voice-leading models, and rhythmic articulation.
+
+---
+
+**Remember:** SONATUM is not a finished-piece generator. It's a **decision surface**. Generate fast, listen critically, iterate until the idea is worth writing.
+
+# What SONATUM Is (and What It Isn’t)
+
+SONATUM is a **stochastic music generation engine** built around **art-music compositional practice**, as codified in widely respected theoretical and pedagogical traditions spanning several centuries.
+
+Its musical models draw directly and deliberately from:
+- **Paul Hindemith**, for general compositional thinking and structural balance;
+- **Giovanni Pierluigi da Palestrina**, for melodic continuity and voice-leading discipline;
+- **Arnold Schoenberg** and **Vincent Persichetti**, for post-tonal and modern harmonic practice;
+- **David Cope**, for process-based thinking and compositional formalization.
+
+SONATUM is **not** a corpus-driven or style-learning system. It does not attempt to imitate styles, composers, or corpora.
+
+It did not analyze, ingest, or train on musical works, and it does not reproduce learned patterns from external data. All musical output is produced through **explicit, hand-designed models**, using constraint-based and stochastic procedures derived from compositional theory. There was no training phase, there is no hidden statistical inference, and no remote computation either: all generation happens **locally, offline**, on the user’s machine.
+
+What SONATUM produces is the direct consequence of its models and your parameters — not of imitation, prediction, or learned behavior. SONATUM models **rules, tendencies, and constraints** — the same kind that composers internalize when studying counterpoint, harmony, orchestration, and form.
+
+
+## Why SONATUM Exists
+
+SONATUM's purpose is not to produce finished works, but to help contemporary composers of **art, experimental, and research-driven music** to **shape, test, and validate ideas quickly**.
+
+SONATUM operates at the **ideational level** of composition:
+it allows you to work with **musical intention**—direction, density, balance, continuity, contrast—rather than with isolated notes. This is not because working at the level of musical substance is unworthy, but because it is often **inefficient when ideas are still unstable**.
+
+SONATUM lives in the space between thinking and writing: where musical ideas are still plastic, testable, and reversible.
+
+Contemporary composition is slow not because of notation, technique, or lack of ideas, but because **ideas are expensive to test**.
+
+Most compositional decisions only reveal their validity **in sound and in context**:
+- whether a process sustains interest over time,
+- whether density should increase or thin out,
+- whether tension accumulates or collapses too early,
+- whether a textural idea scales, or breaks.
+
+SONATUM exists to collapse that delay.
+
+It allows you to express **musical intentions as processes**, then render those intentions audibly and repeatedly, with controlled variation. The result is not a “piece”, but a **decision surface**: something you can listen to, reject, refine, or push further.
+
+**SONATUM helps you decide what is worth writing.**
+
+## How SONATUM Fits into a Composer’s Workflow
+
+You may use SONATUM:
+- purely as a **prototyping instrument**,
+- as a **compositional partner** for building large spans,
+- or anywhere between those extremes.
+
+Nothing in SONATUM forces a single compositional stance. SONATUM is designed to integrate into an existing professional workflow, not replace it.
+
+A typical use cycle looks like this:
+
+1. **Start from structure, not from notes**  
+   Load a template or manually define instrumentation, Sections, and basic proportions.
+
+2. **Generate material**  
+   Bind one or more Generators to specific Sections, as needed. Optionally configure, then generate, listen.
+
+3. **Evaluate by ear**  
+   Decide quickly: keep, regenerate, or reconfigure and regenerate. SONATUM is optimized for iteration, not commitment.
+
+4. **Retouch where it matters**  
+   Edit pitches, durations, voicing, balance, or form directly—only as much as needed to clarify intent.
+
+5. **Repeat or branch**  
+   Regenerate with adjusted parameters, or preserve multiple variants side by side.
+
+6. **Exit when useful**  
+   Export to an interchange format and continue in a DAW or notation environment once the material has proven itself.
+
+> **N.B.:** SONATUM’s score editor is intentionally minimal: sufficient for intervention, unsuitable for engraving. This is a feature, not a limitation. The moment notation concerns dominate, SONATUM has already done its job.
+
+# The hard part: thinking music in processes (instead of notes)
+
+SONATUM does not ask you to stop thinking musically.  
+It asks you to shift *where* musical decisions are made.
+
+If you are used to composing note by note, this can feel unnatural at first.  
+This document exists to make that shift intelligible—and useful.
+
+
+
+## Why this is still music
+
+SONATUM is not a classic stochastic generator.
+
+It does not blindly emit notes, nor does it rely on arbitrary randomness dressed up as surprise. Its logic is much closer to what composition textbooks have described for decades: rules, tendencies, counterweights, and context-aware judgment.
+
+The underlying idea is likely known to you through your past studies of species counterpoint, harmonic progression, voice leading, or formal trajectory:
+
+> music emerges from *regulated choice*, not from absolute freedom.
+
+SONATUM formalizes that idea.
+
+Instead of deciding *which* note comes next, you decide:
+- how pitch should evolve,
+- how dense or sparse the texture should be,
+- how consonant or dissonant the result should tend to be,
+- how strongly the present should respond to the past.
+
+Those decisions are musical. They simply operate at a different level of abstraction.
+
+This is not a departure from composition practice.  
+It is a compression of it.
+
+
+
+## Understanding generated music, in principle
+
+When you click **Generate**, SONATUM does not “compose a piece”.
+
+It performs a sequence of generation cycles, each one making a local musical decision under global guidance.
+
+At a high level, the workflow is this:
+
+1. The generator proposes candidate musical material based on its parameters.
+2. Each candidate is evaluated against musical criteria and contextual constraints.
+3. One candidate is selected and added to the growing musical context.
+4. The cycle repeats until the Section the Generator was bound to is filled.
+5. The result is consolidated and written into the Section, replacing any previous content.
+
+Internally, SONATUM works with abstract musical units rather than notated notes. These units carry information about pitch, duration and intended destination (instrument and voice).
+
+Only after generation is complete does SONATUM resolve these abstractions into conventional notation: adjacent identical pitches are consolidated, their durations merged, and material is distributed into Parts, Voices and Measures.
+
+This separation is intentional.
+
+It allows the system to reason musically *before* committing to notation—much like a composer thinking through an idea before writing it down.
+
+### Sections matter
+
+A **Section** is more than a structural container, because you _bind_ Generators to Sections.
+
+A bound-to Section defines:
+- where generation starts,
+- where it must stop,
+- and which Parts (instruments) are involved.
+
+When you generate, SONATUM writes *into the Section*, respecting its boundaries. Existing material inside that Section is overwritten; material outside it is untouched.
+
+This makes Sections the natural unit of experimentation: small enough to iterate on, large enough to hear _form_ building up.
+
+
+## Understanding compositional classes
+
+One of the most important ideas in SONATUM is that many pieces of music are different *instances* of the same underlying process.
+
+Consider these descriptions:
+
+- “gradually rise in register, then collapse”
+- “increase density and speed, then thin out”
+- “move from instability to consonance”
+- “start slow and sparse, end fast and saturated”
+
+These are not pieces.  
+They are **compositional classes**.
+
+SONATUM is designed to explore such classes by generating multiple concrete realizations of the same process.
+
+### Why results change from one generation to the next
+
+Even with identical settings, repeated generations will not produce identical results.
+
+This is not a bug. It is the point.
+
+SONATUM balances:
+- **consistency**, by respecting your constraints and tendencies,
+- **variation**, by allowing multiple valid solutions,
+- **surprise**, by avoiding deterministic repetition.
+
+If you get wildly different results, your constraints are likely too weak.  
+If you get nearly identical results, they may be too strong.
+
+Learning to place that balance is part of learning to use the tool.
+
+### Context matters
+
+SONATUM does not decide in isolation.
+
+Each generation step observes a **context window**: previously generated material influences what is considered acceptable next. This allows for continuity, reaction, and development over time.
+
+As a result:
+- early decisions matter,
+- local changes propagate,
+- form emerges through accumulation, not planning alone.
+
+
+## What to take away
+
+Thinking in processes does not replace musical intuition.  
+It relocates it.
+
+Instead of asking:
+> “What note should come next?”
+
+you ask:
+> “What should *happen* next?”
+
+SONATUM answers by producing sound—not truth.  
+Your role remains unchanged: to listen, judge, discard, and commit.
+
+The difference is that you can now do that _sooner_.
+
+# Getting the most out of SONATUM
+
+The users who get the most out of SONATUM are not those who search for the
+“right settings”, but those who learn how to **steer behavior** and
+**recognize useful outcomes** early.
+
+
+## Common knowledge
+
+SONATUM separates **global generation behavior** from **trait-specific
+controls**.
+
+- Global settings define *how the system behaves overall*  
+  (e.g. how strict it is, how exploratory it may be, how strongly it
+  reacts to context).
+
+- Trait-specific controls define *particular aspects of the music being
+  shaped*  
+  (pitch movement, density, consonance, rhythm, and so on).
+
+This division is intentional.
+
+### Biases, tendencies, and limits
+In SONATUM, you are not programming music. You are **biasing musical judgment**.
+
+Most parameters in SONATUM do not say “do this”. Instead, they say things like:
+
+- prefer this
+- avoid that
+- allow this within limits
+- react more strongly to that
+
+This mirrors real composition practice. Very little music is written by absolute rules. Most of it emerges from weighted decisions under pressure.
+
+If your results feel chaotic, your biases are too weak. If they feel rigid, your limits are too tight.
+
+
+### Work principles
+
+SONATUM will never give you *the* solution. It will give you **several plausible ones**. Your task is not to eliminate variation, but to decide:
+- which variations are informative,
+- which are irrelevant,
+- which point toward something worth pursuing.
+
+Treat each generation as a *question answered*, not as a result delivered.
+
+Regenerate when:
+- the overall behavior feels wrong,
+- the trajectory misses its target,
+- density, register, or energy are off in principle.
+
+Edit when:
+- the idea is right but the surface needs adjustment,
+- local details obscure an otherwise useful draft,
+- you are committing to material rather than testing it.
+
+Editing too early hides structural problems. Regenerating too late wastes time.
+
+A good draft will never be polished. However, it should tell you:
+- whether the process holds over time,
+- where tension accumulates or dissipates,
+- how voices interact,
+- whether the form reads clearly *without explanation*.
+
+If you find yourself fixing a lot of notes, stop and ask whether the **process**
+needs adjusting instead.
+
+### Deciding what to keep
+
+Keep material that:
+- clarifies a direction,
+- suggests continuation,
+- survives multiple hearings.
+
+Discard material that:
+- only works once,
+- requires justification,
+- collapses outside its immediate context.
+
+SONATUM is designed to make discarding cheap. Use that advantage.
+
+### Tips for effective generating
+
+- Work in short Sections.
+- Change one parameter group at a time.
+- Generate multiple times before judging.
+- Use Undo/Redo deliberately.
+- Save/duplicate Projects when something feels promising.
+
+The goal is not to converge quickly. It is to **learn quickly**.
+
+## The Multiline Generator
+
+The **Multiline Generator** is SONATUM’s most general-purpose generator.
+It produces anything from a single line to dense polyphony, from loose counterpoint to compact homophonic blocks, depending on how its parameters are biased.
+
+It is best understood not as a “melody generator” or a “harmony generator”, but as a **simultaneous-event generator**: at each step, it decides _how many voices_ act, _how they relate_, and _how they evolve in context_.
+
+This makes it both powerful and unforgiving: small parameter changes can have large musical consequences.
+
+### What it is good at
+
+- exploring textural density and thinning
+- shaping register over time
+- balancing melodic independence vs. vertical coherence
+- producing evolving polyphony or chordal writing
+- prototyping formal trajectories rather than motifs
+
+If you are unsure which generator to start with, this is usually the right one.
+
+### Parameters
+
+Parameters fall into two broad categories:
+- **global / generic parameters** (gray): they affect the generator’s overall decision-making behavior;
+- **musical trait parameters** (colored): they bias specific musical aspects.
+
+Some parameters can be **animated**, meaning their value evolves over musical time via envelopes. This is often where the generator becomes truly expressive.
+
+Below is a practical description of each parameter, focusing on _musical effect_, not implementation.
+
+**Use Seeded Randomness**, **Random Seed**, **Metric Placement** and **Voice Cohesion** are recent additions. They are described here so you know they exist; their behavior may still change.
+
+#### 1. Use Seeded Randomness (global, boolean)
+Whether a generation can be repeated exactly.
+- Off → every run yields different material
+- On → the same seed, with the same parameters, yields the same music
+
+Engages the **Random Seed** parameter below.
+
+---
+
+#### 2. Random Seed (global)
+The seed used when the switch above is on.
+- Same seed and same configuration → identical output, every time
+- A different seed explores an alternative you can always return to
+
+A new version of SONATUM may realize the same seed differently.
+
+---
+
+#### 3. Analysis Window (global)
+How much previously generated material is considered when deciding what comes next.
+
+- Low values → short memory, local reactions
+- High values → longer continuity, smoother evolution
+
+Use smaller windows for volatile textures, larger ones for long arcs.
+
+---
+
+#### 4. Heterogeneity (global)
+How tolerant the generator is of internal variety.
+- Low values → uniform behavior, tighter identity
+- High values → contrast, irregularity, mixed gestures
+
+Useful when exploring “one idea, many realizations”.
+
+---
+
+#### 5. Hazard (global)
+How willing the generator is to take risks.
+- Low values → conservative, predictable outcomes
+- High values → abrupt changes, surprises
+
+Increase cautiously; this parameter "shakes" all others.
+
+---
+
+#### 6. Error Margin (global)
+How strictly musical evaluations are enforced.
+- Low values → strict judgment, fewer acceptable candidates
+- High values → looser acceptance, rougher results
+
+If generation frequently stalls or feels overly constrained, raise this slightly.
+
+---
+
+#### 7. Highest Permitted Pitch (musical)
+Upper register limit, expressed relatively.
+- Shapes tessitura and perceived brightness
+- Animating this parameter is a common way to “open” the texture over time
+
+---
+
+#### 8. Lowest Permitted Pitch (musical)
+Lower register limit.
+- Controls gravity and weight
+- Often animated in opposition to highest pitch to compress or expand register
+
+---
+
+#### 9. Durations Tendency (musical)
+Bias toward shorter or longer durations.
+- Lower values → shorter, more active rhythms
+- Higher values → longer, sustained material
+
+This affects tendency, not fixed values.
+
+---
+
+#### 10. Metric Placement (musical)
+How idiomatically durations sit within the meter.
+- Low values → durations favor syncopation, off-beat entries, and off-beat notes held into the next measure
+- High values → durations favor the beat and its common divisions; syncopation only where prepared or already established
+
+All beats are treated alike: this weighs how a rhythm sits in the meter, not strong beats against weak ones.
+
+---
+
+#### 11. Voice Cohesion (musical)
+Whether voices read as continuous lines or as scattered activity.
+- Low values → fragmented textures, pitches scattered across voices
+- High values → voices emerge, peak, and recede before yielding to others
+
+---
+
+#### 12. Number of Voices (musical)
+Controls how many concurrent voices are active.
+- Low values → monophony or sparse polyphony
+- High values → dense textures or chordal writing
+
+Animating this parameter is an effective way to shape density.
+
+---
+
+#### 13. Use Melodic Model (musical, boolean)
+Enables melodic continuity models.
+- On → voices behave as lines
+- Off → voices behave more as events
+
+Usually enabled unless deliberately seeking fragmentation.
+
+---
+
+#### 14. Melodic Direction Balance (musical)
+
+Applies a self-balancing melodic model to the top-most voice: upward motion tends to be answered by downward motion, larger intervals by smaller ones, excess directionality by correction. Also favors melodic entropy over repetition.
+
+- Low values → unbalanced, contradictory lines;
+- High values → strongly regulated lines;
+
+Overuse can make melodies feel overly predictable.
+
+---
+
+#### 15. Intrinsic Consonance (musical)
+Bias toward consonant or dissonant vertical results.
+- Low values → friction, tension
+- High values → stability, clarity
+
+One of the most musically decisive parameters. Often animated to articulate form.
+
+---
+
+#### 16. Enforce Minimum Consonance (musical, boolean)
+If enabled, enforces a hard lower bound on consonance.
+- Useful for maintaining intelligibility
+- Can suppress productive tension if overused
+
+---
+
+#### 17. Chord Progression (musical)
+Controls voice-leading coherence between successive vertical structures. Does not imply tonality.
+- Low values → permissive, abrupt voice leading;
+- High values → extremely strict continuity; voices resist independent motion
+
+Extreme high values result in parallel chordal blocks.
+
+---
+
+#### 18. Voice Restlessness (musical)
+Controls temporal alignment of attacks across voices.
+- Low values → voices change asynchronously; polyphony emerges
+- High values → voices tend to attack together; homophonic behavior emerges
+
+At the lowest settings, motion may stall almost completely.
+
+---
+
+#### 19. Harmonic Distribution (musical)
+Controls progression of vertical spacing between adjacent notes in chordal structures.
+
+- Low values → inverted pyramid: tighter spacing at the bottom, wider spacing toward the top
+- High values → pyramid: wider spacing at the bottom, tighter spacing above
+
+Influences perceived weight and grounding, spectral balance, clarity of inner voices.
+
+
+### Working with animation
+
+Any _animatable_ parameter can evolve over the duration of the target Section using an **envelope**.
+
+This is often more powerful than setting a single static value.
+
+Typical uses:
+- opening register gradually
+- increasing consonance toward a cadence
+- thinning voices over time
+- shifting from activity to stasis
+
+Think of envelopes as _formal gestures_, not automation.
+
+### Good practice
+- Start with fewer parameters actively biased.
+- Animate one or two key parameters instead of many.
+- Regenerate several times before judging a configuration.
+- Listen for behavior, not details.
+- Save presets when a configuration teaches you something — even if you discard the output.
+
+### Limitations & gotchas
+- Generation overwrites the target Section.
+- Extreme parameter combinations can lead to unstable or uninformative output.
+- Over-constraining reduces variability without guaranteeing quality.
+- Editing generated material too early can mask structural problems.
+
+The Multiline Generator is at its best when used as a **decision amplifier**, not a note factory.
+
+Used well, it does not give you answers. It gives you evidence.
+
+## The Atonal Line Generator
+
+The **Atonal Line Generator** is a legacy, single-line generator dedicated to producing **freely atonal melodic material**. It only writes to the **first staff** in the bound Section.
+
+It is intentionally narrow in scope: one voice, no harmony, no texture decisions. In exchange, it offers fine-grained control over **melodic contour**, **intervallic behavior**, **rhythm**, and **balance**.
+
+While it has been superseded in flexibility by the Multiline Generator, it remains useful when you want to **focus exclusively on line behavior**, especially for inner voices, descants, or raw solo material.
+
+The generator treats pitch and duration as separate concerns:
+- **Durations** are chosen stochastically, guided by weighted preferences.
+- **Pitch** is shaped through balancing models that regulate:
+  - step vs. skip motion,
+  - ascending vs. descending tendencies.
+
+The result is a line that moves, reacts to itself, and avoids obvious redundancy while remaining stylistically plausible in an atonal context.
+
+### Parameters
+
+All parameters are static (non-animated). Their effect must be judged statistically, across several generations.
+
+#### Initial Direction Is Up
+Selects the initial orientation of the melodic profile.
+
+This parameter works in conjunction with **Climax Point** to define one of four archetypal contours:
+- ascent
+- descent
+- peak
+- valley
+
+Enabling this option restricts the first segment of the melody to upward motion; disabling it enforces downward motion.
+
+---
+
+#### Initial Direction Weight
+Controls how strongly later segments tend to imitate the initial direction.
+- Low values → early direction has little long-term influence
+- High values → persistent directional bias
+
+At extreme values, this parameter can override the intended global contour.
+
+---
+
+#### Climax Point
+Suggests the temporal location of the profile’s turning point. Expressed as a percentage of total length:
+- 0% → immediate reversal
+- 100% → no reversal
+
+Used together with **Initial Direction Is Up**, this parameter determines whether the melody forms a peak, valley, ascent, or descent.
+
+---
+
+#### Use Rests
+Enables the insertion of rests.
+
+Usually left enabled, as rests contribute to phrasing, articulation, and perceptual clarity.
+
+---
+
+#### Notes to Rests Ratio
+Controls the density of rests, if rests are enabled.
+- Low values → punctuated, pointillistic lines
+- High values → dense, almost breathless continuity
+
+Extreme settings can be effective, but are stylistically assertive.
+
+---
+
+#### Durations
+Defines **which note values are allowed** and how often they are favored.
+
+Durations are selected via weighted odds, not fixed probabilities. Your input is treated as a tendency, not a prescription.
+
+Use narrow selections for coherence; wide selections for volatility.
+
+---
+
+#### Step Motion Intervals
+Defines **allowed intervals for step motion** (seconds and primes), with weighted preferences.
+
+This parameter shapes cohesion and introspection.
+Heavily biased step motion produces compact, inward lines.
+
+---
+
+#### Skip Motion Intervals
+Defines **allowed intervals for skip motion** (all other intervals), with weighted preferences.
+
+Skip motion introduces expansion, contrast, and instability.
+Balance carefully against step motion to avoid either monotony or chaos.
+
+---
+
+#### Analysis Window
+Controls how many recent notes are considered when deciding what comes next.
+- Low values → short memory, reactive behavior
+- High values → longer continuity, more deliberate motion
+
+A value around 5 is often a good compromise.
+
+---
+
+#### Max Adjustment
+Controls how strongly the analysis influences the next decision.
+- Low values → weak corrective force, drifting lines
+- High values → strong compensation, eloquent motion
+
+High values are suited to soloistic material; lower values work better for background lines.
+
+
+### Good practice
+- Generate several variants before judging.
+- Change one parameter group at a time.
+- Use this generator for lines, not textures.
+- Combine or edit results rather than expecting a finished melody.
+
+### Limitations & gotchas
+- Single voice only.
+- No progress reporting.
+- Writes to top staff only (you can temporarily nudge any instrument to this position).
+- Does not observe the range of the current instrument.
+- No parameter animation.
+- Extreme configurations can contradict intended profiles.
+- Musical quality emerges statistically, not deterministically.
+
+The Atonal Line Generator is best treated as a line sketcher: frugal, focused, and disposable.
+
+For anything involving texture, density, or form, the Multiline Generator is the better tool.
+
+## The Atonal Harmony Generator
+
+The **Atonal Harmony Generator** is a legacy generator dedicated to producing
+**freely atonal, homophonic chordal textures**. It only writes to the **first staff** in the bound Section — multi-voice instruments (e.g., piano) are recommendable.
+
+Its scope is deliberately narrow: it generates **homorhythmic vertical structures** (chorals, blocks, sustained harmonic fields), not polyphony or independent lines. Within that scope, it offers controlled exploration of harmonic substance, spacing, and progression.
+
+While largely superseded by the Multiline Generator, it remains useful when you want to prototype **static or slowly evolving harmonic backgrounds** without engaging polyphonic complexity.
+
+The generator operates in two conceptual stages:
+
+1. It **enumerates possible chords** using stochastic selection within
+   user-defined harmonic bounds.
+2. It **orders and filters** these chords into a progression using deterministic
+   criteria informed by recent context.
+
+The result is not harmonic motion in the tonal sense, but **harmonic succession**: changes that read as intentional, controlled, and stylistically coherent in a freely atonal language.
+
+All voices move together. There is no internal voice independence.
+
+---
+
+### Parameters
+
+All parameters are static. As with other legacy generators, results must be judged **statistically**, across multiple generations.
+
+#### Harmonic Ranks  
+Defines the **intervallic substance** of the chords to be considered.
+
+A harmonic rank is a group of related vertical intervals, ordered from more
+consonant (thirds, sixths) to more dissonant (seconds, sevenths).
+
+- Favoring consonant ranks → clearer, more stable sonorities
+- Favoring dissonant ranks → dense, abrasive harmonic fields
+
+Octaves (doublings) are handled automatically where appropriate.
+
+---
+
+#### Durations  
+Defines which rhythmic values are allowed for the chordal blocks and how often they
+are favored.
+
+Only durations suitable for homorhythmic textures are available; very short values
+(e.g. sixteenths) are intentionally excluded.
+
+As elsewhere, weights express **tendencies**, not guarantees.
+
+---
+
+#### Lowest Permitted Note  
+Sets the **lowest allowed pitch** for the generated harmony, expressed as a MIDI
+note number.
+
+Use this to control register weight and avoid unusable extremes.
+
+---
+
+#### Highest Permitted Note  
+Sets the **highest allowed pitch**, also as a MIDI note number.
+
+Together with the lowest limit, this defines the usable harmonic band.
+
+---
+
+#### Analysis Window  
+Controls how many **previous chords** are considered when deciding the next one.
+
+- Low values → abrupt changes, weak continuity
+- High values → smoother progression, stronger local logic
+
+Extremely high values may reduce variability.
+
+---
+
+#### Deterministics Strength  
+Controls how strongly analytical decisions override randomness.
+
+- Low values → exploratory, unstable progressions
+- High values → conservative, repetitive motion
+
+This parameter directly modulates the effect of `Analysis Window`.
+
+### Good practice
+
+- Use moderate harmonic ranks before exploring extremes.
+- Keep analysis windows small for texture, larger for progression.
+- Treat results as **background material**, not thematic statements.
+- Combine multiple generations rather than refining a single one.
+
+This generator excels at producing *usable harmonic mass* quickly.
+
+---
+
+### Limitations & gotchas
+
+- Strictly homophonic output.
+- No independent voice behavior.
+- Writes to top staff only (you can temporarily nudge any multi-staff instrument to this position, e.g., piano).
+- No animated parameters.
+- Extreme deterministics values can freeze motion.
+- Superseded in flexibility by the Multiline Generator.
+
+The Atonal Harmony Generator is best understood as a **harmonic sketching tool**:
+frugal, focused, and disposable.
+
+For evolving harmony, polyphony, or form-level control, prefer the Multiline Generator.
+
+# Retouching generated music: the notation editor
+
+## Disclaimer: barebone editing by contract
+
+SONATUM includes a notation editor, but it is **not a score editor in the traditional sense**.
+
+It exists to **retouch generated material**, not to author music from scratch.
+This is a deliberate design choice, not a missing feature.
+
+If you approach the editor as a finishing environment, you will be disappointed.
+If you approach it as a **decision-support tool**, it does exactly what it should.
+
+The in-app editor is designed for **touch-ups that help you decide whether the material is worth keeping**:
+- fix local pitch issues,
+- adjust durations and ties,
+- clarify rhythmic intent,
+- correct obvious artifacts of generation,
+- test small alternatives without regenerating.
+
+It is intentionally frugal, shallow, and forgiving.
+
+The editor is **not** meant for:
+- long-form composition,
+- engraving,
+- complex rhythmic structures,
+- articulation, dynamics, or expressive markings,
+- final score preparation.
+
+If you find yourself shaping form, orchestrating extensively, or refining notation for performance, you are already past the point where SONATUM should remain involved.
+
+### When editing in SONATUM makes sense
+
+Edit in-app when:
+- the process is right, but details are slightly off,
+- you want to audition small corrections quickly,
+- regeneration would destroy useful context,
+- you are still evaluating an idea.
+
+Editing at this stage is part of **assessment**, not commitment.
+
+### When exporting is the better choice
+
+Export and continue elsewhere when:
+- the musical direction is confirmed,
+- the material survives repeated listening,
+- further work is no longer exploratory,
+- engraving, orchestration, or mixing become current concerns.
+
+SONATUM’s job is finished at that point.
+
+### Tips for effective editing
+
+- Edit sparingly; regenerate boldly.
+- Fix symptoms only after addressing causes.
+- _Avoid polishing material you are still unsure about_.
+- Use the editor to *test*, not to *rescue*.
+
+> The notation editor is a **transitional space**: use it to progress from exploration to commitment, then move on.
+
+## Understanding how SONATUM “understands” music
+
+SONATUM’s notation editor is built around a **generation-first model**.
+To use it effectively, it helps to understand a few structural assumptions
+that differ from traditional notation software.
+
+This is not a data model explanation.
+It is a **mental model** for editing without surprises.
+
+### Project and Score
+
+A **Project** (`.sona`) is the outer container of your work.
+It holds both music and the Generators that produce it.
+
+The **Score** contains the music itself.
+Nothing outside the Score is audible.
+
+---
+
+### Sections: where generation happens
+
+A **Section** is an addressable region of the Score.
+
+Generators write **into Sections**, overwriting existing content.
+
+Think of Sections as **experimental zones**:
+small enough to regenerate, large enough to hear form.
+
+Sections are independent in content, but identical in structure.
+
+---
+
+### Parts: instruments, not occurrences
+
+A **Part** represents an instrument instance.
+
+The same Part exists across all Sections.
+If you change an instrument, clef, or staff count,
+you change it everywhere.
+
+For instruments that use more than one clef, SONATUM adds clef changes wherever a passage would otherwise need many ledger lines, mid-measure if necessary.
+
+To control this, open the Part editor and set **Clef strategy**:
+- **auto** (default): uses the clefs chosen under **Clef pool**.
+- **manual**: one clef per staff, set under **Clef(s)**.
+
+Where even the best clef leaves a passage far above or below the staff, SONATUM uses an octave line: 8va or 15ma above, 8vb or 15mb below. The Notes keep their pitch; only where they are drawn changes. Singers' Parts never get octave lines. To leave them out for a Part, clear **Use octave lines** in the Part editor.
+
+This is why SONATUM is consistent across generated material,
+and why Parts feel “global” while Sections feel “local”.
+
+Instruments of the same name (e.g., Violin 1 and Violin 2) stay together.
+Nudging one swaps it with its neighbour inside the group;
+at the group's edge, the whole group moves past the next instrument.
+
+---
+
+### Measures: shared time containers
+
+Measures exist **across Parts**.
+
+Deleting, moving, copying or pasting a Measure in one Part affects all Parts.
+This enforces temporal alignment and avoids hidden desynchronization.
+
+Measures are **elastic**:
+they may be underfull or overfull.
+SONATUM adapts their effective duration automatically.
+
+Do not expect strict bar arithmetic here.
+Expect continuity.
+
+---
+
+### Voices: fixed polyphony layers
+
+Each Part always has a fixed number of **Voices**
+(two per staff, whether they are used or not).
+
+Voices are not created or deleted.
+They are selected.
+
+This guarantees stable polyphony
+and avoids accidental structural edits while retouching.
+
+---
+
+### Clusters: musical events
+
+A **Cluster** is the fundamental musical event.
+
+- empty Cluster → rest
+- one Note → note
+- multiple Notes → chord
+
+Duration, dots (single and double), and tuplets belong to the Cluster,
+not to individual Notes.
+
+The editor offers only the dots a value can actually carry: the shortest durations cannot be dotted, because the time a dot adds must itself be writable as a note.
+
+Editing Clusters means editing **events**, not symbols.
+
+---
+
+### Notes: pitch only
+
+A **Note** is a pitch element inside a Cluster.
+
+Notes know nothing about duration or rhythm.
+They only define pitch, octave, and ties.
+Ties apply only while there's a matching next Note; the setting itself is kept nevertheless.
+
+This separation is why SONATUM can consolidate,
+merge, or reshape generated material safely.
+
+---
+
+### What this implies for editing
+
+- Edit **locally**, think **globally**
+- Expect structure to persist, content to change
+- Fix events before fixing details
+- If an edit propagates, it is by design
+
+SONATUM’s editor is optimized for **retouching outcomes of processes**,
+not for building notation atom by atom.
+
+Once the music stops being experimental,
+export it and move on.
+
+## Essential guide: changing, removing, “nudging”, and adding music
+
+SONATUM edits **musical structure**, not notation glyphs. All score editing follows a small set of consistent operations. Once understood, these apply everywhere.
+
+### Editing existing material
+
+To alter an existing musical element:
+
+- select it either in the **score** or in the **Project Structure**;
+- adjust its properties in the **editor panel** that becomes active.
+
+For some element types, **batch editing** is supported:
+- select multiple compatible elements using standard multi-selection (Shift / Cmd / Option);
+- shared properties can then be edited simultaneously in the editor panel.
+
+This procedure applies equally to pitch-related, time-related, and structural properties.
+
+---
+
+### Moving the selection from the keyboard
+
+The Score is a hierarchy, and the **Selection** menu lets you walk it without reaching for the mouse:
+
+- **Select parent** — `⌃⌘↑`
+- **Select first child** — `⌃⌘↓`
+- **Select previous / next sibling** — `⌃⌘←` and `⌃⌘→`
+
+The sibling commands continue into the neighbouring container, which is the quickest way to walk a whole Voice Cluster by Cluster.
+
+Combined with the editor panel, this is usually the fastest way to audit generated material: step through it, and read each element's properties as it becomes selected.
+
+---
+
+### Listening to part of the score
+
+The **Audition** menu plays the whole Score, or what you have selected.
+
+Its first item — `⇧⌘Space`, or **Play** in the toolbar — reads the selection, picks a mode, and is labelled after it:
+
+- several Measures or Voices, or several Clusters or Notes within one Voice: **Play selection**, only what is selected;
+- Clusters or Notes spread over several Voices: **Play from selection (filtered)**, only those Voices, from the earliest selected element to the end;
+- a single Note, Cluster, Voice, Measure or Section: **Play from selection (all)**, everything from there to the end;
+- anything else, including a Part (an instrument, not a moment in time): **Play all**.
+
+While playback runs, the same item — and the same key — stops it, and its label says how:
+
+- after a filtered playback, **Stop and stay**: the Clusters sounding at that moment become the selection, and the score stays where it is (with nothing sounding, the selection simply comes back);
+- otherwise, **Stop and return**: the selection comes back, in view.
+
+The toolbar's **Play** and **Stop** buttons show the same names as tooltips.
+
+When the automatic choice is not the one you want, **Audition → Advanced** lists every mode. Two of them have keys of their own: `⌥⇧Space` for **Play selection**, `⌃⌘Space` for **Play from selection (filtered)**. These keys only start playback.
+
+**Audition → Long selection gaps** decides what *Play selection* does with Measures holding nothing selected:
+- **Skip** drops them; shorter gaps still play as written;
+- **Preserve** plays them as silence.
+
+---
+
+### Deleting vs. clearing
+
+There are two distinct ways of removing material:
+
+- **Delete**  
+
+  Removes the selected elements themselves.  
+  Invoke via toolbar, context menu, or application menu.
+
+- **Clear**, available for some element types.
+
+  Removes the *content* of selected elements while preserving their structural position.  
+  This is especially relevant for musical events (named `clusters`), where clearing pitch content preserves time.
+
+Use **Delete** to reshape structure.  
+Use **Clear** to reshape sound without disturbing structure.
+
+---
+
+### Nudging: reordering without rewriting
+
+Nudging reorders existing material in time or hierarchy.
+
+- select one or more elements in the score;
+- invoke **Nudge before** or **Nudge after**.
+
+Nudging is the preferred way to:
+- rearrange generated material,
+- refine form,
+- correct placement errors
+
+...without duplicating or re-entering music.
+
+---
+
+### Adding material: containers first
+
+New elements are always added **to a logical container**:
+
+- to add a Measure, select its parent Part;
+- to add musical events (i.e., `clusters`), select a Voice;
+- to add pitch, select an existing event; the new pitch goes above the chord in the upper voice, and below it in the lower voice.
+
+To add an element right beside an existing one instead, select it and invoke **Insert before** or **Insert after**: a Cluster (also from one of its Notes), a Measure (across all Parts), a Section, or a Part (of the same instrument, in every Section).
+
+This leads to an important, non-obvious principle:
+
+**Rests are not a separate type of element.**
+
+A rest is a **musical event with no pitch content**.
+
+- a silent event exists as a container;
+- adding pitch to it turns silence into sound;
+- removing pitch turns sound back into silence.
+
+This design allows SONATUM to preserve time while freely transforming pitch content — an essential property when retouching generated music.
+
+## What to take away
+
+This editor is designed for **intervention**, not inscription. You do not “write” music here in the traditional sense; you reshape, correct, and reorganize musical material, likely generated.
+
+### Musical events: one concept, three appearances
+
+In SONATUM, notes, rests, and chords are the same kind of object.
+
+- An event with no pitches appears as a rest.
+- An event with one pitch appears as a note.
+- An event with multiple pitches appears as a chord.
+
+This distinction matters because:
+- **removing pitches preserves time**;
+- **removing the event reshapes time**.
+
+Use this deliberately. Converting sound into silence is not the same as deleting structure.
+
+---
+
+### Time is flexible
+
+Measures define a *reference span*, not a hard container.
+
+- Events may underfill or overfill a Measure.
+- Unoccupied time is implicit and shown as ghost rests.
+- Ghost rests are not errors and do not require fixing.
+
+Deleting events may cause later material to shift. Deleting pitch content does not.
+
+---
+
+### Nudging is the primary editing tool
+
+Nudging reorders existing material without duplicating or destroying it.
+
+Use nudging to reshape generated material without regenerating it:
+- reposition events (notes, chords, or rests);
+- reorder Measures;
+- rearrange Sections.
+- rearrange Voices.
+- change order of instruments in the Score (in every Section at once).
+
+Nudging can cross structural boundaries, which makes it a powerful form tool as well as a local correction mechanism.
+
+When reshaping material, **nudge instead of copy–paste**.
+
+---
+
+### Copy, cut, and paste are structural
+
+Copying and pasting operate on complete musical objects. Think of paste as *structural replacement or insertion*, not as a visual duplication.
+
+Key points:
+- Source and target must be of compatible types.
+- A Measure is copied and pasted whole, across all Parts. Its time signature and bar type travel with it; a time signature that would only repeat the one in force is dropped.
+- Multiple paste modes are available:
+  - overwrite,
+  - paste _into_ (target must be a logical parent, e.g., select a Voice to paste a Cluster into it),
+  - paste _before_ / _after_.
+- Multi-selection is supported.
+- Commands are offered only where they apply: a Section's only Measure can be copied, not cut.
+
+---
+
+### Measures, Parts, Sections: scope matters
+
+- Measures exist across all Parts. Editing a Measure affects the entire Score vertically.
+- Parts exist across all Sections. Editing a Part affects all Sections horizontally.
+- Sections define bounded musical regions. They exist for large-scale rearrangement and (re)generation.
+
+---
+
+### Editing Philosophy
+
+SONATUM deliberately avoids deep notation workflows.
+
+Use the editor to:
+- fix pitch content,
+- adjust durations,
+- rebalance texture,
+- correct local voice-leading issues,
+- prepare material for export.
+
+When notation detail becomes the goal, export and continue work in a dedicated environment.
+
+The editor is doing its job when it stays out of your way.
+
+# Supporting Workflows
+
+SONATUM includes a small set of auxiliary tools meant to support **decision-making**, **comparison**, and **structural exploration**. They are not compositional ends in themselves, but practical accelerators once material exists.
+
+---
+
+## Score-Editing Aids
+
+Three menus make retouching a score faster. Their commands act on the selection at once, without a dialog.
+
+- **Macros ▸ Time savers**: one-keystroke edits.
+  - **Transpose pitch**: moves pitches by fixed intervals (§ *Transposing Material*, below).
+  - **Set pitch** and **Toggle pitch**: enter pitches by note letter (§ *Setting and Toggling Pitches*).
+  - The duration commands: step or set lengths (§ *Adjusting Durations*).
+  - **Ties**: **Tie** (`⌃=`) ties each selected Note to the next Note of the same pitch, where there is one;
+    **Untie** (`⌃⌥=`) clears the selected Notes' ties. A selected Cluster stands for all its Notes.
+- **Selection**: walks the Score from the keyboard (*Retouching generated music*, § *Moving the selection from the keyboard*).
+- **Audition**: plays the selection, or from it, so that harmony and orchestration decisions can be made with ease (*Retouching generated music*, § *Listening to part of the score*).
+
+---
+
+## Score Spacing
+
+**View ▸ Score spacing** sets how densely the score is laid out on screen: **Tight** fits more measures on each system, **Loose** fewer, and **Balanced** (the default) sits in between. Systems break between measures; only a measure too wide for a whole system is split. The choice is kept across sessions and does not affect exports.
+
+---
+
+## Transposing Material
+
+Transposition in SONATUM is a **structure-preserving operation**. It applies equally to single events and to large spans of music, and it works in two ways: **chromatic**, by a stated number of semitones, and **diatonic**, by a number of staff steps.
+
+### Typical uses
+- testing registral placement;
+- checking balance across instruments;
+- producing doublings or parallel layers;
+- rapidly auditioning alternative pitch levels.
+
+### Parameters
+- **Direction**: up or down.
+- **Interval**: simple chromatic interval.
+- **Additional octaves**: for compound transpositions.
+- **Keep existing**: retain original material alongside the transposed result (useful for doublings or parallel harmony).
+
+The dialog transposes chromatically. Diatonic transposition is reached through the shortcuts below.
+
+### Fixed-interval shortcuts
+
+Under **Macros ▸ Time savers ▸ Transpose pitch**, four intervals are available as single keystrokes, without opening the dialog:
+
+| Interval | Up | Down |
+|---|---|---|
+| Octave | `⌘8` | `⌥⌘8` |
+| Fifth | `⌘5` | `⌥⌘5` |
+| Third | `⌘3` | `⌥⌘3` |
+| Semitone | `⌘2` | `⌥⌘2` |
+
+The octave, fifth, and third move **diatonically** — by staff steps, so the written interval is what you asked for and its exact size follows the material. The semitone moves **chromatically**.
+
+These apply to whatever the selection addresses, down to a single Note inside a chord.
+
+### Gotchas & limitations
+- There is no scale- or mode-aware logic: diatonic here means "by staff steps", not "within a key".
+- All music is represented at **sounding pitch**; there is no hidden instrument transposition to compensate for.
+- Extreme transpositions may push material outside reasonable instrumental ranges — SONATUM does not correct for this automatically.
+- Undo aggressively: transposition is easy to apply and just as easy to revert.
+
+---
+
+## Setting and Toggling Pitches
+
+Under **Macros ▸ Time savers**, two submenus enter pitches by note letter, A to G:
+
+- **Set pitch** — `⌃` + letter: the selected Notes take that letter's pitch. A selected Cluster holding a single Note works too; rests and chords are left alone.
+- **Toggle pitch** — `⌃⇧` + letter: all selected Clusters, whether selected directly or through their Notes, gain the pitch, or lose it if they already hold it. Empty Clusters may gain Notes this way, so rests turn into notes or chords; non-empty ones can lose all content, so chords become notes or rests.
+
+By default, setting or toggling a pitch uses the nearest pitch of that letter above the selected one. Hold `⌥` to use the nearest one below instead.
+
+Pitches entered this way are always naturals. A Note's own letter leaves it in place, so you can't reach its octave this way; use **Transpose pitch** (`⌘8` / `⌥⌘8`) instead.
+
+If no single pitch is selected, the application uses the last pitch it remembers. A pitch is remembered whenever a single Note is edited, transposed, set, or toggled in.
+
+### Gotchas & limitations
+- A chord holds each pitch once: a Note set onto a pitch the chord already holds moves on to the next letter.
+
+---
+
+## Scaling Pitch Content
+
+Pitch scaling alters the **intervallic structure** of existing melodic material. It is not transposition: absolute pitches may change unpredictably, but *relationships* are transformed in controlled ways.
+
+### What “scaling” means
+Scaling multiplies the size of melodic intervals:
+- factors greater than 1 enlarge motion;
+- factors less than 1 compress motion;
+- a factor of 1 leaves material unchanged.
+
+> Example: the melodic passage `E-F-G` (1,2) becomes E-F#-A# (2,4) after scaling its intervals by `2`.
+
+This is a structural operation, not a stylistic one.
+
+### Strategies
+- **Constant factor**  
+  All intervals are scaled uniformly.
+
+- **Progressive**  
+  Scaling factor evolves linearly across the selection, from start to end.
+
+- **Threshold-based**  
+  Only intervals above or below a given size are affected.
+
+### Alignment options
+Because scaling changes ambitus, the result can be:
+- anchored to the original starting pitch;
+- centered within the original range;
+- aligned to the original ceiling or floor.
+
+Alignment does not “fix” range issues—it merely positions the result predictably.
+
+### Special cases
+- Scaling toward zero collapses intervals into repeated pitches; these may be preserved or consolidated, and may include non-selected ones in the same Voice.
+- Reversing direction while scaling yields chromatic inversion around a controllable axis.
+
+### Gotchas & limitations
+- All scaling results are rounded to semitone resolution.
+- Aggressive scaling can quickly destroy playability or register sense.
+- Best used as an **exploratory transform**, not as a refinement tool.
+
+---
+
+## Adjusting Durations
+
+Every musical event addressed by the selection can be moved one step along the ladder of writable durations, without opening a dialog:
+
+- **Longer** — `⌘]`
+- **Shorter** — `⌘[`
+
+Longer, Shorter, Overgrow and Shrink in place live under **Macros ▸ Time savers ▸ Change duration**.
+
+Each event steps independently, and the ladder includes dotted values, so a plain eighth becomes a dotted eighth before it becomes a quarter. Events already at either end of the ladder simply stay where they are.
+
+- **Overgrow** — `⌥⌘]`
+- **Shrink in place** — `⌥⌘[`
+
+These step a Cluster the same way, but the music that follows doesn't shift. Overgrow takes the extra length from the next Clusters in the Voice: they are consumed in full or in part, and a partly consumed one may be split into tied notes. With nothing left to consume, it can still grow up to a whole note. It doesn't cross the barline; instead, it overfills the Measure if needed. Shrink in place pads the freed space with rests, kept as condensed as possible. What is left of a rest a Cluster grows into is condensed the same way. The selection can be Clusters or Notes, with at most one Cluster per Voice.
+
+**Set duration** — `⌃1` to `⌃7`, Whole to 64th — gives the selected Clusters that value, without a dot, whatever follows. **Set duration in place** — `⌃⌥1` to `⌃⌥7` — does the same the way Overgrow and Shrink in place would, keeping what follows in place. Both live under **Macros ▸ Time savers**.
+
+### Gotchas & limitations
+- Measures do not enforce their time signature, so stepping durations changes how full a Measure is rather than pushing material out of it.
+- Tuplets are dissolved by the operation and re-derived afterwards from the durations that result.
+- Overgrowing over a tuplet's first note ends the tuplet: its remaining notes become regular ones.
+- The selection may be Notes, Clusters, Voices, or Measures; Parts and Sections are deliberately refused, as restyling every duration in a Part is not something to reach for with a keystroke.
+
+---
+
+## Templates, Saving, and Exporting
+
+### Templates
+
+Templates are **preconfigured starting points**, not special Project types.
+
+- They are regular SONATUM Projects stored as templates.
+- Opening a template always creates an **unsaved working copy**.
+- Templates typically include:
+  - predefined instrumentation;
+  - one or more Sections;
+  - a Generator already bound to a Section;
+  - a preset already loaded.
+
+The intended workflow is immediate:  
+open → generate → listen.
+
+You create a template simply by saving a Project into the templates folder.
+
+---
+
+### Save vs. Export
+
+These serve different purposes.
+
+- **Save**  
+  Stores the current Project state as a SONATUM archive.  
+  Use this while ideas are still evolving.
+
+- **Export**  
+  Converts musical content into an interchange or audio format.  
+  Use this when SONATUM’s job is done.
+
+Exporting does not affect the Project state.
+
+Exported ABC files keep the automatic clef changes. To export each staff in its usual clef instead, turn off **File ▸ Export ▸ ABC clef changes**.
+
+Exported ABC files also keep the octave lines. To leave them out, turn off **File ▸ Export ▸ ABC octave lines**.
+
+---
+
+### File Types
+
+- **`.sona`** — SONATUM archive  
+  The main Project file: Score, Generator bindings, choices and configuration.
+
+- **`.sont`** — SONATUM template  
+  A Project intended as a starting point; always opens unsaved.
+
+- **`.sonp`** — SONATUM preset  
+  Generator parameter sets, managed internally via presets.  
+  Users do not manipulate these files directly.
+
+---
+
+### Practical advice
+
+- Use templates to eliminate setup friction.
+- Save often while exploring.
+- Export only once material has proven itself.
+- Treat macros as **structural probes**, not finishing tools.
+
+Supporting workflows exist to help you decide faster—not to keep you inside SONATUM longer than necessary.
+
+# Changelog
+
+## 1.6.2
+
+### New
+
+- Score spacing is now configurable (View menu).
+- Application text size can now be adjusted (View > Interface size).
+- Auto clefs: staves change clef with the music to spare ledger lines (Part editor > Clef strategy).
+- Octave lines: 8va, 8vb, 15ma and 15mb take over where clefs alone leave too many ledger lines.
+- Multi-project editing: up to ten projects open at once, in tabs (File > Projects).
+- The user guide now has a glossary of unfamiliar terms or meanings (Help > User guide).
+- Score can now be scrolled sideways, panned and zoomed via trackpad and mouse.
+
+### Improved
+
+- Editor lists and generator tab bars are easier to scroll sideways.
+- The score zoom slider now zooms around the selection.
+- Octave-transposing instruments now default to octave clefs.
+- Set and Toggle pitch go up by default, down with ⌥; a pitch toggled in is selected.
+- Mid-measure system breaks are now rare.
+- Audition: ⌥⇧Space plays the selection, ⌃⌘Space plays from it (filtered).
+- Shift-click now selects everything in between, on every staff.
+- Shift-click now selects notes by their timing, not their order.
+- Measures paste into whichever parts match; parts empty in the copy are skipped.
+- Copying selected voices is now permitted when some of them are empty.
+- Dialogs and progress windows now open without flicker and block more reliably.
+- All icons were revisited and now look sharp at any size.
+- Icons are now more visible in the Project Structure panel when selected.
+- The Project Structure panel is now easier to skim through.
+- Inactive buttons are now easier to tell apart from active ones.
+- Tuplet settings in the Cluster panel now read as a ratio (e.g. 3 : 2 sixteenths).
+- A time signature can be set up first, then applied in one step (Measure panel).
+- Visuals have been refined for improved ergonomics, legibility, aesthetics and flexibility.
+- Memory usage has been reduced by up to 130 MB.
+
+### Fixed
+
+- Clicking a system with hidden empty staves no longer selects the wrong instrument.
+- Editor panels now lose focus when hidden.
+- Clicking an instrument's name in the score after opening another project now selects it.
+- Accidentals now clear noteheads in augmented unisons between adjacent voices.
+- Rests in a lower voice no longer collide with upper-voice noteheads or with their own beams.
+- Section names and measure numbers no longer float far above the staff.
+- A section starting a system no longer shows its name at the end of the previous system.
+- The main window now opens centered on the primary display from the very start.
+- Export ABC no longer writes black as "#0", which other ABC tools reject.
+- Whole-note chords' selection now spans all their notes.
+- Accidentals no longer overlap the note before them in dense, multi-staff passages.
+- Tuplet brackets and their numbers no longer touch notes on the nearby staff.
+- Quit no longer asks to discard changes that were all undone.
+- Tuplet brackets now span the full width of their notes and rests.
+- Delayed Editor edits, such as typing, can no longer result in lost or misplaced data.
+- A second voice's rests no longer hide behind the first voice's; each can be clicked.
+- Tuplet brackets no longer stand too low under chords, nor cut into them from above.
+- Scroll bars no longer overlap list content.
+- Time signatures' numbers are now centred on each other (e.g. 10 over 4).
+- Fit selection is now unavailable when nothing is selected in the score.
+- The Note editor now shows the correct instrument range.
+- Erroneous tuba transposition was removed.
+
+## 1.6.1
+
+### New
+
+- Set duration and Set duration in place: one keystroke per value, Whole to 64th.
+- Audition menu: play all, the selection, or from it; ⇧⌘Space picks the mode; stop in place.
+- Insert before / after (⌥⌘↩ / ⌃⌘↩): a cluster, measure, section or part beside the selected one.
+- Overgrow and Shrink in place — duration steps that don't shift the following music.
+- Set pitches and build or refine chords by note letter; pitch commands reorganized.
+- Tie and Untie the selected notes (⌃= / ⌃⌥=).
+- New instruments: French horn (single), Soprano, Alto, Tenor, Bass; new choir ensembles.
+
+### Improved
+
+- Nudging always crosses measure and section boundaries; the Nudge mode is retired.
+- Previous / next sibling now continue into the next measure or section; "(force)" items retired.
+- Entered pitch, duration, rest/note choice and instrument survive undo, redo and project changing.
+- Transposing or resizing a single note sets the pitch or duration of the next one added.
+- Refactor base score logic to improve tuplet handling and codebase maintainability.
+- Notes added to existing chords no longer intermix with the original ones.
+- A new part takes the last instrument chosen, or Piano; never a nameless part.
+- Choosing an instrument or a tuplet duration takes effect at once, without a one-second wait.
+- Audio renders up to ~4x faster on dense scores: playback starts up to 2x sooner, WAV export 2-4x.
+- Notes end at their written length, for a crisper sound.
+
+### Fixed
+
+- Fix tenor and contrabass clefs rendering, display and export.
+- Transposed notes stay within C0 to G9; a note that would leave that range stays where it is.
+- A pitch transposition or scaling that changes nothing no longer records an undo step.
+- Scale intervals moves pitches again, and consolidates a selection of clusters.
+- Export ABC no longer writes ties that lead nowhere.
+- A tuplet's first note that outgrows its tuplet now resets to a plain beat, with no leftover dot.
+- Single-note tuplets no longer crash the score display; they show the number only, no bracket.
+- Automatic line breaks inside beamed notes no longer crash the score display.
+- Rests in a second voice no longer go missing when they make the measure too long.
+- Violin's F4 (MIDI 65) was silent.
+- Eleven more silent notes, across Vibraphone, Bass guitar, Flute, Viola, Harp and Harpsichord.
+- Progress windows no longer open too narrow on a secondary display.
+- Playback never stopped when the score or selection ended with a rest.
+
+## 1.6.0
+
+### New
+
+- Engine version shown in the Multiline progress dialog and Info sheet.
+- With the nudge lock off, measures nudge across section boundaries.
+
+### Improved
+
+- Multiline Generator ~11x faster.
+- Metric Placement rebuilt: weighs syncopation, beat division and preparation; all beats treated alike.
+- Seeds saved with earlier versions may produce different music.
+- Measures copy and paste whole, across all parts, time signature included.
+- Larger text in prompts, progress windows and the Project/Section fields.
+- Hovering the score shows an element at once, faintly, and leaves selected ones alone.
+- Selected elements show solid, with the music under them clearly visible.
+- Templates, the startup project and the Multiline Generator's presets remade for the current engine.
+
+### Fixed
+
+- Pasting a measure before/after grew one part only, breaking the layout.
+- Pasted measures lost their time signature.
+- Wrong accidentals where two voices share a staff.
+- A measure inserted before a wider one showed its width until reload.
+- Prompt dialogs dropped their last line of text.
+- Selecting measures across several parts could crash the app.
+- Deleting adjacent elements left the Project selected.
+- Cut was offered on a section's only measure.
+- A nudge that moved nothing still added an undo step.
+- Deleting measures across sections could leave a section empty.
+- Nudging same-name instruments (e.g., two violins) misbehaved, and sections disagreed on their order.
+- Range selection in some older projects also picked a stray element, pages away.
+- Selecting in the score no longer sends the view to another page.
+- Every selected element stays highlighted, across page turns, edits and undo.
+- The selection is hidden during playback and comes back, in view, when playback stops.
+- Selecting in the score, including a part's name or a right-click, no longer scrolls the score.
+- Fit Selection and Fit Width go to the selection's page first.
+- Fitting the selection zooms out until all of it shows, e.g. a part's name on every system.
+- During playback, the score keeps every sounding note in view, zooming out if needed.
+- An edit that moves the selection to another page now follows it there and brings it into view.
+- The Multiline Generator's settings no longer crash when its presets folder holds other files.
+
+## 1.5.9
+
+### New
+
+- Multiline Generator rebuilt as a standalone engine: 2-3x faster, and more stable.
+- Seeded randomness: repeat a generation exactly, or explore variants you can return to.
+- Two new Multiline parameters: Metric Placement and Voice Cohesion.
+- Diatonic transposition, alongside the chromatic one.
+- Fixed-interval shortcuts: octave, fifth, third (diatonic) and semitone (chromatic).
+- Longer / shorter duration on `⌘]` and `⌘[`.
+- Transposition now reaches a single note inside a chord.
+- Walk the score hierarchy from the keyboard: parent, first child, previous and next sibling.
+- Double-dotted durations are available again.
+- The first generator is preselected when a project opens.
+- Macros menu reorganized; one-keystroke commands grouped under "Time savers".
+
+### Improved
+
+- The project structure panel refreshes what changed, instead of rebuilding the whole tree.
+- macOS shortcuts moved off chords the system and its text fields already claim.
+- Copy, cut and paste work in text fields again.
+- Larger, consistent text in dialogs, editor panels and generator configuration.
+- Keys no longer alter a focused control by accident.
+
+### Fixed
+
+- Playback hung when started on a note tied from an earlier one.
+- Undo restored the wrong selection, or none at all.
+- Rectangular selection behaved unintuitively once it crossed a measure.
+- Macros ignored multiple selection, acting on one element only.
+- Notes colliding on the same pitch behaved differently by route, and could crash unpredictably.
+- Pitches were an octave off where an accidental crossed an octave boundary.
+- Adding an element on another page left it unhighlighted, and did not turn the page.
+- Turning pages stranded a selection border and dropped the highlight.
+- The editor offered dots that cannot be written.
+- A major overhaul of a significant portion of the codebase, correcting long-standing errors.
+
+# Glossary
+
+Terms SONATUM uses in a sense of its own, each with the part of this guide that explains it.
+
+| Term | Meaning | Learn more |
+|---|---|---|
+| **Animated parameter** | A Generator parameter whose value changes over the length of the Section it writes into, following an envelope, instead of holding one value throughout. Only the Multiline Generator has them. | § *Working with animation* |
+| **Binding** | What ties a Generator to the music it writes. In the Generator's editor panel, Binding chooses which generator the node runs (the Multiline Generator, for instance), and Output connections lists the Sections it writes into; Generate stays unavailable until at least one Section is listed. | § *Sections matter* |
+| **Clear** | Removes the content of the selected elements but keeps their place: cleared Clusters become rests and keep their time. Delete, by contrast, removes the elements themselves, and later material may shift. | § *Deleting vs. clearing* |
+| **Clef strategy** | A Part setting that decides how its clefs are chosen. With auto, the default for instruments that use more than one clef, SONATUM changes clef wherever a passage would otherwise need many ledger lines, mid-measure if necessary, choosing from the Part's Clef pool; with manual, each staff keeps the one clef set for it. | § *Parts: instruments, not occurrences* |
+| **Cluster** | One musical event in a Voice, not a tone cluster: with no Notes it is a rest, with one Note a note, with several a chord. Duration, dots and tuplets belong to the Cluster, not to its Notes. | § *Clusters: musical events* |
+| **Compositional class** | A family of pieces that realize the same process, such as "gradually rise in register, then collapse". Generating again with the same settings gives another member of the same class. | § *Understanding compositional classes* |
+| **Context window** | The stretch of already generated music a Generator takes into account when choosing what comes next. Its size is the Analysis Window parameter. | § *Context matters* |
+| **Diatonic transposition** | Transposition by staff steps: the written interval is the one you asked for, and its exact size follows the material. There is no key or mode involved, so it is not transposition within a scale. | § *Transposing Material* |
+| **Generator** | A node of the Project, listed under Generators in the Project Structure panel, that writes music into the Sections bound to it. Generating again overwrites the previous result. | § *Getting the most out of SONATUM* |
+| **Ghost rest** | A faint rest SONATUM draws where a Voice leaves part of a Measure, or of a tuplet, unfilled. It is not part of the Project: it cannot be selected or edited, and needs no fixing. | § *Time is flexible* |
+| **Measure** | One bar of one Part, holding its Voices. The Measures at the same position in a Section belong together: inserting, deleting, moving, copying or pasting a Measure in one Part does the same in every Part. | § *Measures: shared time containers* |
+| **Note** | One pitch inside a Cluster, with its octave and tie, but no duration of its own. A tie applies only while the next Cluster in the Voice holds the same pitch; the setting is kept even when it does not. | § *Notes: pitch only* |
+| **Nudge** | Moves the selected elements before or after their neighbours, without copying or re-entering anything: Clusters, Voices, Measures, Sections, and Parts (the order of instruments, in every Section at once). Nudging can cross structural boundaries. | § *Nudging: reordering without rewriting* |
+| **Octave line** | An 8va or 15ma line above, or 8vb or 15mb below, that SONATUM adds by itself where even the best clef leaves a passage far from the staff. The notes keep their pitch, only where they are drawn changes; singers' Parts never get them, and clearing Use octave lines in the Part editor leaves them out. | § *Parts: instruments, not occurrences* |
+| **Overfull Measure** | A Measure holding more music than its time signature. SONATUM does not push the excess into the next Measure: the Measure simply lasts longer, in every Part, and the shorter Voices are filled out with ghost rests. | § *Measures: shared time containers* |
+| **Part** | One instrument of the Score, with its staves and clefs. Every Section holds the same Parts: the music differs from Section to Section, but changing a Part's instrument, clefs or staff count, or nudging it, changes it in every Section. | § *Parts: instruments, not occurrences* |
+| **Project** | One piece of work, saved as a `.sona` file: it holds the Score and the Generators that write into it. | § *Project and Score* |
+| **Rest** | Not an element of its own, but a Cluster with no Notes. Adding a pitch to it turns it into a note, and removing a Cluster's last pitch turns it back into a rest, in both cases without changing its duration. | § *Adding material: containers first* |
+| **Score** | The music of a Project, divided into Sections. Nothing outside the Score is audible. | § *Project and Score* |
+| **Section** | A stretch of the Score, made of consecutive Measures, that Generators write into: generating overwrites what is inside the Section and leaves the rest of the Score untouched. Sections differ in content but hold the same Parts. | § *Sections matter* and § *Sections: where generation happens* |
+| **Seeded randomness** | A Multiline Generator setting that makes a generation repeatable: with it on, the same Random Seed and the same parameters give the same music every time, and another seed gives an alternative you can return to. A new version of SONATUM may realize the same seed differently. | § *The Multiline Generator* |
+| **Sounding pitch** | How all music in SONATUM is written, transposing instruments included; the transposition the Part editor shows is for information only. | § *Transposing Material* |
+| **Underfull Measure** | A Measure whose Voices hold less music than its time signature. The remainder shows as ghost rests and plays as silence; nothing needs fixing. | § *Time is flexible* |
+| **Voice** | One of the two rhythmic lines of each staff, in every Measure. A Voice may hold chords, so it is not a voice in the part-writing sense; Voices are never added or deleted, only selected, and an unused one stays empty. | § *Voices: fixed polyphony layers* |
+
+# Acknowledgements
+
+We rely on a number of open-source projects to provide specific features of SONATUM. We are deeply grateful to all the authors listed below.
+
+| What | Used in SONATUM for | License |
+|---|---|---|
+| abc2svg, by Jean-François Moine, 2014–2018 ([github.com/moinejf/abc2svg](https://github.com/moinejf/abc2svg)), ported to ActionScript | engraving the score (ABC notation to SVG) | GNU LGPL 3.0 or later |
+| AS3SVGRenderer, by Lucas Lorentz ([github.com/LucasLorentz/AS3SVGRenderer](https://github.com/LucasLorentz/AS3SVGRenderer)), forked | drawing the engraved score | MIT License |
+| FluidSynth 1.x ([fluidsynth.org](https://www.fluidsynth.org)), as compiled for Flash by the flash-midi-player project ([github.com/yhuiban/flash-midi-player](https://github.com/yhuiban/flash-midi-player)) | synthesis: playback and audio export | GNU LGPL 2.1 or later |
+| FxMarker 1.0 beta, by Alex Ciobanu | text templates: the score's ABC (drawn and exported), the generators' messages | Apache License 2.0 |
+| as3corelib, by Adobe ([github.com/mikechambers/as3corelib](https://github.com/mikechambers/as3corelib)) | MD5 hashing | BSD 3-Clause License |
+| Noto Sans and Noto Serif 2.015, by the Noto Project Authors ([github.com/notofonts](https://github.com/notofonts/latin-greek-cyrillic)) | the text of the user interface and of the score | SIL Open Font License 1.1 (`assets/fonts/OFL.txt` in the application's bundle) |

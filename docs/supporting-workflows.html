@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Supporting Workflows — SONATUM User Guide</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SONATUM includes a small set of auxiliary tools meant to support decision-making, comparison, and structural exploration." />
+  <link rel="canonical" href="https://sonatum.ai/docs/supporting-workflows.html" />
+  <link rel="alternate" type="text/markdown" href="supporting-workflows.md" title="This chapter in Markdown" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="../assets/img/icon.svg" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/docs.css" />
+</head>
+<body>
+  <header class="docs-bar">
+    <a class="docs-home" href="../index.html" title="Back to sonatum.ai"><img src="../assets/img/icon.svg" alt="" />SONATUM</a>
+    <span class="docs-sep" aria-hidden="true">/</span>
+    <a class="docs-title" href="index.html">User Guide</a>
+    <span class="docs-version">1.6.2 · 1 December 2026</span>
+    <a class="docs-get" href="https://www.musehub.com/app/sonatum-432" target="_blank" rel="noopener noreferrer">Get SONATUM</a>
+  </header>
+
+  <div class="docs-layout">
+    <nav class="docs-side" aria-label="Chapters">
+<ol class="docs-chapters">
+  <li><a href="index.html">Contents</a></li>
+  <li><a href="quick-start-guide.html">Quick Start Guide</a></li>
+  <li><a href="what-sonatum-is-and-what-it-isnt.html">What SONATUM Is (and What It Isn’t)</a></li>
+  <li><a href="the-hard-part-thinking-music-in-processes-instead-of-notes.html">The hard part: thinking music in processes (instead of notes)</a></li>
+  <li><a href="getting-the-most-out-of-sonatum.html">Getting the most out of SONATUM</a></li>
+  <li><a href="retouching-generated-music-the-notation-editor.html">Retouching generated music: the notation editor</a></li>
+  <li><a href="supporting-workflows.html" aria-current="page">Supporting Workflows</a></li>
+  <li><a href="changelog.html">Changelog</a></li>
+  <li><a href="glossary.html">Glossary</a></li>
+  <li><a href="acknowledgements.html">Acknowledgements</a></li>
+</ol>
+    </nav>
+    <main class="docs-main">
+
+      <article class="docs-content">
+<h1 id="supporting-workflows"><a class="anchor-mark" href="#supporting-workflows">§</a> Supporting Workflows <a href="index.html#toc-supporting-workflows" class="toc-link">[TOC]</a></h1>
+<p>SONATUM includes a small set of auxiliary tools meant to support <strong>decision-making</strong>, <strong>comparison</strong>, and <strong>structural exploration</strong>. They are not compositional ends in themselves, but practical accelerators once material exists.</p>
+<hr>
+
+<h2 id="score-editing-aids"><a class="anchor-mark" href="#score-editing-aids">§</a> Score-Editing Aids <a href="index.html#toc-supporting-workflows--score-editing-aids" class="toc-link">[TOC]</a></h2>
+<p>Three menus make retouching a score faster. Their commands act on the selection at once, without a dialog.</p>
+<ul>
+<li><strong>Macros ▸ Time savers</strong>: one-keystroke edits.<ul>
+<li><strong>Transpose pitch</strong>: moves pitches by fixed intervals (<a href="supporting-workflows.html#transposing-material">§ <em>Transposing Material</em></a>, below).</li>
+<li><strong>Set pitch</strong> and <strong>Toggle pitch</strong>: enter pitches by note letter (<a href="supporting-workflows.html#setting-and-toggling-pitches">§ <em>Setting and Toggling Pitches</em></a>).</li>
+<li>The duration commands: step or set lengths (<a href="supporting-workflows.html#adjusting-durations">§ <em>Adjusting Durations</em></a>).</li>
+<li><strong>Ties</strong>: <strong>Tie</strong> (<code>⌃=</code>) ties each selected Note to the next Note of the same pitch, where there is one;
+<strong>Untie</strong> (<code>⌃⌥=</code>) clears the selected Notes&#39; ties. A selected Cluster stands for all its Notes.</li>
+</ul>
+</li>
+<li><strong>Selection</strong>: walks the Score from the keyboard (<em>Retouching generated music</em>, <a href="retouching-generated-music-the-notation-editor.html#essential-guide-changing-removing-nudging-and-adding-music--moving-the-selection-from-the-keyboard">§ <em>Moving the selection from the keyboard</em></a>).</li>
+<li><strong>Audition</strong>: plays the selection, or from it, so that harmony and orchestration decisions can be made with ease (<em>Retouching generated music</em>, <a href="retouching-generated-music-the-notation-editor.html#essential-guide-changing-removing-nudging-and-adding-music--listening-to-part-of-the-score">§ <em>Listening to part of the score</em></a>).</li>
+</ul>
+<hr>
+
+<h2 id="score-spacing"><a class="anchor-mark" href="#score-spacing">§</a> Score Spacing <a href="index.html#toc-supporting-workflows--score-spacing" class="toc-link">[TOC]</a></h2>
+<p><strong>View ▸ Score spacing</strong> sets how densely the score is laid out on screen: <strong>Tight</strong> fits more measures on each system, <strong>Loose</strong> fewer, and <strong>Balanced</strong> (the default) sits in between. Systems break between measures; only a measure too wide for a whole system is split. The choice is kept across sessions and does not affect exports.</p>
+<hr>
+
+<h2 id="transposing-material"><a class="anchor-mark" href="#transposing-material">§</a> Transposing Material <a href="index.html#toc-supporting-workflows--transposing-material" class="toc-link">[TOC]</a></h2>
+<p>Transposition in SONATUM is a <strong>structure-preserving operation</strong>. It applies equally to single events and to large spans of music, and it works in two ways: <strong>chromatic</strong>, by a stated number of semitones, and <strong>diatonic</strong>, by a number of staff steps.</p>
+
+<h3 id="transposing-material--typical-uses"><a class="anchor-mark" href="#transposing-material--typical-uses">§</a> Typical uses <a href="index.html#toc-supporting-workflows--transposing-material--typical-uses" class="toc-link">[TOC]</a></h3>
+<ul>
+<li>testing registral placement;</li>
+<li>checking balance across instruments;</li>
+<li>producing doublings or parallel layers;</li>
+<li>rapidly auditioning alternative pitch levels.</li>
+</ul>
+
+<h3 id="transposing-material--parameters"><a class="anchor-mark" href="#transposing-material--parameters">§</a> Parameters <a href="index.html#toc-supporting-workflows--transposing-material--parameters" class="toc-link">[TOC]</a></h3>
+<ul>
+<li><strong>Direction</strong>: up or down.</li>
+<li><strong>Interval</strong>: simple chromatic interval.</li>
+<li><strong>Additional octaves</strong>: for compound transpositions.</li>
+<li><strong>Keep existing</strong>: retain original material alongside the transposed result (useful for doublings or parallel harmony).</li>
+</ul>
+<p>The dialog transposes chromatically. Diatonic transposition is reached through the shortcuts below.</p>
+
+<h3 id="transposing-material--fixed-interval-shortcuts"><a class="anchor-mark" href="#transposing-material--fixed-interval-shortcuts">§</a> Fixed-interval shortcuts <a href="index.html#toc-supporting-workflows--transposing-material--fixed-interval-shortcuts" class="toc-link">[TOC]</a></h3>
+<p>Under <strong>Macros ▸ Time savers ▸ Transpose pitch</strong>, four intervals are available as single keystrokes, without opening the dialog:</p>
+<table>
+<thead>
+<tr>
+<th>Interval</th>
+<th>Up</th>
+<th>Down</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Octave</td>
+<td><code>⌘8</code></td>
+<td><code>⌥⌘8</code></td>
+</tr>
+<tr>
+<td>Fifth</td>
+<td><code>⌘5</code></td>
+<td><code>⌥⌘5</code></td>
+</tr>
+<tr>
+<td>Third</td>
+<td><code>⌘3</code></td>
+<td><code>⌥⌘3</code></td>
+</tr>
+<tr>
+<td>Semitone</td>
+<td><code>⌘2</code></td>
+<td><code>⌥⌘2</code></td>
+</tr>
+</tbody></table>
+<p>The octave, fifth, and third move <strong>diatonically</strong> — by staff steps, so the written interval is what you asked for and its exact size follows the material. The semitone moves <strong>chromatically</strong>.</p>
+<p>These apply to whatever the selection addresses, down to a single Note inside a chord.</p>
+
+<h3 id="transposing-material--gotchas-limitations"><a class="anchor-mark" href="#transposing-material--gotchas-limitations">§</a> Gotchas & limitations <a href="index.html#toc-supporting-workflows--transposing-material--gotchas-limitations" class="toc-link">[TOC]</a></h3>
+<ul>
+<li>There is no scale- or mode-aware logic: diatonic here means &quot;by staff steps&quot;, not &quot;within a key&quot;.</li>
+<li>All music is represented at <strong>sounding pitch</strong>; there is no hidden instrument transposition to compensate for.</li>
+<li>Extreme transpositions may push material outside reasonable instrumental ranges — SONATUM does not correct for this automatically.</li>
+<li>Undo aggressively: transposition is easy to apply and just as easy to revert.</li>
+</ul>
+<hr>
+
+<h2 id="setting-and-toggling-pitches"><a class="anchor-mark" href="#setting-and-toggling-pitches">§</a> Setting and Toggling Pitches <a href="index.html#toc-supporting-workflows--setting-and-toggling-pitches" class="toc-link">[TOC]</a></h2>
+<p>Under <strong>Macros ▸ Time savers</strong>, two submenus enter pitches by note letter, A to G:</p>
+<ul>
+<li><strong>Set pitch</strong> — <code>⌃</code> + letter: the selected Notes take that letter&#39;s pitch. A selected Cluster holding a single Note works too; rests and chords are left alone.</li>
+<li><strong>Toggle pitch</strong> — <code>⌃⇧</code> + letter: all selected Clusters, whether selected directly or through their Notes, gain the pitch, or lose it if they already hold it. Empty Clusters may gain Notes this way, so rests turn into notes or chords; non-empty ones can lose all content, so chords become notes or rests.</li>
+</ul>
+<p>By default, setting or toggling a pitch uses the nearest pitch of that letter above the selected one. Hold <code>⌥</code> to use the nearest one below instead.</p>
+<p>Pitches entered this way are always naturals. A Note&#39;s own letter leaves it in place, so you can&#39;t reach its octave this way; use <strong>Transpose pitch</strong> (<code>⌘8</code> / <code>⌥⌘8</code>) instead.</p>
+<p>If no single pitch is selected, the application uses the last pitch it remembers. A pitch is remembered whenever a single Note is edited, transposed, set, or toggled in.</p>
+
+<h3 id="setting-and-toggling-pitches--gotchas-limitations"><a class="anchor-mark" href="#setting-and-toggling-pitches--gotchas-limitations">§</a> Gotchas & limitations <a href="index.html#toc-supporting-workflows--setting-and-toggling-pitches--gotchas-limitations" class="toc-link">[TOC]</a></h3>
+<ul>
+<li>A chord holds each pitch once: a Note set onto a pitch the chord already holds moves on to the next letter.</li>
+</ul>
+<hr>
+
+<h2 id="scaling-pitch-content"><a class="anchor-mark" href="#scaling-pitch-content">§</a> Scaling Pitch Content <a href="index.html#toc-supporting-workflows--scaling-pitch-content" class="toc-link">[TOC]</a></h2>
+<p>Pitch scaling alters the <strong>intervallic structure</strong> of existing melodic material. It is not transposition: absolute pitches may change unpredictably, but <em>relationships</em> are transformed in controlled ways.</p>
+
+<h3 id="scaling-pitch-content--what-scaling-means"><a class="anchor-mark" href="#scaling-pitch-content--what-scaling-means">§</a> What “scaling” means <a href="index.html#toc-supporting-workflows--scaling-pitch-content--what-scaling-means" class="toc-link">[TOC]</a></h3>
+<p>Scaling multiplies the size of melodic intervals:</p>
+<ul>
+<li>factors greater than 1 enlarge motion;</li>
+<li>factors less than 1 compress motion;</li>
+<li>a factor of 1 leaves material unchanged.</li>
+</ul>
+<blockquote>
+<p>Example: the melodic passage <code>E-F-G</code> (1,2) becomes E-F#-A# (2,4) after scaling its intervals by <code>2</code>.</p>
+</blockquote>
+<p>This is a structural operation, not a stylistic one.</p>
+
+<h3 id="scaling-pitch-content--strategies"><a class="anchor-mark" href="#scaling-pitch-content--strategies">§</a> Strategies <a href="index.html#toc-supporting-workflows--scaling-pitch-content--strategies" class="toc-link">[TOC]</a></h3>
+<ul>
+<li><p><strong>Constant factor</strong><br>All intervals are scaled uniformly.</p>
+</li>
+<li><p><strong>Progressive</strong><br>Scaling factor evolves linearly across the selection, from start to end.</p>
+</li>
+<li><p><strong>Threshold-based</strong><br>Only intervals above or below a given size are affected.</p>
+</li>
+</ul>
+
+<h3 id="scaling-pitch-content--alignment-options"><a class="anchor-mark" href="#scaling-pitch-content--alignment-options">§</a> Alignment options <a href="index.html#toc-supporting-workflows--scaling-pitch-content--alignment-options" class="toc-link">[TOC]</a></h3>
+<p>Because scaling changes ambitus, the result can be:</p>
+<ul>
+<li>anchored to the original starting pitch;</li>
+<li>centered within the original range;</li>
+<li>aligned to the original ceiling or floor.</li>
+</ul>
+<p>Alignment does not “fix” range issues—it merely positions the result predictably.</p>
+
+<h3 id="scaling-pitch-content--special-cases"><a class="anchor-mark" href="#scaling-pitch-content--special-cases">§</a> Special cases <a href="index.html#toc-supporting-workflows--scaling-pitch-content--special-cases" class="toc-link">[TOC]</a></h3>
+<ul>
+<li>Scaling toward zero collapses intervals into repeated pitches; these may be preserved or consolidated, and may include non-selected ones in the same Voice.</li>
+<li>Reversing direction while scaling yields chromatic inversion around a controllable axis.</li>
+</ul>
+
+<h3 id="scaling-pitch-content--gotchas-limitations"><a class="anchor-mark" href="#scaling-pitch-content--gotchas-limitations">§</a> Gotchas & limitations <a href="index.html#toc-supporting-workflows--scaling-pitch-content--gotchas-limitations" class="toc-link">[TOC]</a></h3>
+<ul>
+<li>All scaling results are rounded to semitone resolution.</li>
+<li>Aggressive scaling can quickly destroy playability or register sense.</li>
+<li>Best used as an <strong>exploratory transform</strong>, not as a refinement tool.</li>
+</ul>
+<hr>
+
+<h2 id="adjusting-durations"><a class="anchor-mark" href="#adjusting-durations">§</a> Adjusting Durations <a href="index.html#toc-supporting-workflows--adjusting-durations" class="toc-link">[TOC]</a></h2>
+<p>Every musical event addressed by the selection can be moved one step along the ladder of writable durations, without opening a dialog:</p>
+<ul>
+<li><strong>Longer</strong> — <code>⌘]</code></li>
+<li><strong>Shorter</strong> — <code>⌘[</code></li>
+</ul>
+<p>Longer, Shorter, Overgrow and Shrink in place live under <strong>Macros ▸ Time savers ▸ Change duration</strong>.</p>
+<p>Each event steps independently, and the ladder includes dotted values, so a plain eighth becomes a dotted eighth before it becomes a quarter. Events already at either end of the ladder simply stay where they are.</p>
+<ul>
+<li><strong>Overgrow</strong> — <code>⌥⌘]</code></li>
+<li><strong>Shrink in place</strong> — <code>⌥⌘[</code></li>
+</ul>
+<p>These step a Cluster the same way, but the music that follows doesn&#39;t shift. Overgrow takes the extra length from the next Clusters in the Voice: they are consumed in full or in part, and a partly consumed one may be split into tied notes. With nothing left to consume, it can still grow up to a whole note. It doesn&#39;t cross the barline; instead, it overfills the Measure if needed. Shrink in place pads the freed space with rests, kept as condensed as possible. What is left of a rest a Cluster grows into is condensed the same way. The selection can be Clusters or Notes, with at most one Cluster per Voice.</p>
+<p><strong>Set duration</strong> — <code>⌃1</code> to <code>⌃7</code>, Whole to 64th — gives the selected Clusters that value, without a dot, whatever follows. <strong>Set duration in place</strong> — <code>⌃⌥1</code> to <code>⌃⌥7</code> — does the same the way Overgrow and Shrink in place would, keeping what follows in place. Both live under <strong>Macros ▸ Time savers</strong>.</p>
+
+<h3 id="adjusting-durations--gotchas-limitations"><a class="anchor-mark" href="#adjusting-durations--gotchas-limitations">§</a> Gotchas & limitations <a href="index.html#toc-supporting-workflows--adjusting-durations--gotchas-limitations" class="toc-link">[TOC]</a></h3>
+<ul>
+<li>Measures do not enforce their time signature, so stepping durations changes how full a Measure is rather than pushing material out of it.</li>
+<li>Tuplets are dissolved by the operation and re-derived afterwards from the durations that result.</li>
+<li>Overgrowing over a tuplet&#39;s first note ends the tuplet: its remaining notes become regular ones.</li>
+<li>The selection may be Notes, Clusters, Voices, or Measures; Parts and Sections are deliberately refused, as restyling every duration in a Part is not something to reach for with a keystroke.</li>
+</ul>
+<hr>
+
+<h2 id="templates-saving-and-exporting"><a class="anchor-mark" href="#templates-saving-and-exporting">§</a> Templates, Saving, and Exporting <a href="index.html#toc-supporting-workflows--templates-saving-and-exporting" class="toc-link">[TOC]</a></h2>
+
+<h3 id="templates-saving-and-exporting--templates"><a class="anchor-mark" href="#templates-saving-and-exporting--templates">§</a> Templates <a href="index.html#toc-supporting-workflows--templates-saving-and-exporting--templates" class="toc-link">[TOC]</a></h3>
+<p>Templates are <strong>preconfigured starting points</strong>, not special Project types.</p>
+<ul>
+<li>They are regular SONATUM Projects stored as templates.</li>
+<li>Opening a template always creates an <strong>unsaved working copy</strong>.</li>
+<li>Templates typically include:<ul>
+<li>predefined instrumentation;</li>
+<li>one or more Sections;</li>
+<li>a Generator already bound to a Section;</li>
+<li>a preset already loaded.</li>
+</ul>
+</li>
+</ul>
+<p>The intended workflow is immediate:<br>open → generate → listen.</p>
+<p>You create a template simply by saving a Project into the templates folder.</p>
+<hr>
+
+<h3 id="templates-saving-and-exporting--save-vs-export"><a class="anchor-mark" href="#templates-saving-and-exporting--save-vs-export">§</a> Save vs. Export <a href="index.html#toc-supporting-workflows--templates-saving-and-exporting--save-vs-export" class="toc-link">[TOC]</a></h3>
+<p>These serve different purposes.</p>
+<ul>
+<li><p><strong>Save</strong><br>Stores the current Project state as a SONATUM archive.<br>Use this while ideas are still evolving.</p>
+</li>
+<li><p><strong>Export</strong><br>Converts musical content into an interchange or audio format.<br>Use this when SONATUM’s job is done.</p>
+</li>
+</ul>
+<p>Exporting does not affect the Project state.</p>
+<p>Exported ABC files keep the automatic clef changes. To export each staff in its usual clef instead, turn off <strong>File ▸ Export ▸ ABC clef changes</strong>.</p>
+<p>Exported ABC files also keep the octave lines. To leave them out, turn off <strong>File ▸ Export ▸ ABC octave lines</strong>.</p>
+<hr>
+
+<h3 id="templates-saving-and-exporting--file-types"><a class="anchor-mark" href="#templates-saving-and-exporting--file-types">§</a> File Types <a href="index.html#toc-supporting-workflows--templates-saving-and-exporting--file-types" class="toc-link">[TOC]</a></h3>
+<ul>
+<li><p><strong><code>.sona</code></strong> — SONATUM archive<br>The main Project file: Score, Generator bindings, choices and configuration.</p>
+</li>
+<li><p><strong><code>.sont</code></strong> — SONATUM template<br>A Project intended as a starting point; always opens unsaved.</p>
+</li>
+<li><p><strong><code>.sonp</code></strong> — SONATUM preset<br>Generator parameter sets, managed internally via presets.<br>Users do not manipulate these files directly.</p>
+</li>
+</ul>
+<hr>
+
+<h3 id="templates-saving-and-exporting--practical-advice"><a class="anchor-mark" href="#templates-saving-and-exporting--practical-advice">§</a> Practical advice <a href="index.html#toc-supporting-workflows--templates-saving-and-exporting--practical-advice" class="toc-link">[TOC]</a></h3>
+<ul>
+<li>Use templates to eliminate setup friction.</li>
+<li>Save often while exploring.</li>
+<li>Export only once material has proven itself.</li>
+<li>Treat macros as <strong>structural probes</strong>, not finishing tools.</li>
+</ul>
+<p>Supporting workflows exist to help you decide faster—not to keep you inside SONATUM longer than necessary.</p>
+
+
+      </article>
+      <nav class="docs-pager" aria-label="Previous and next">
+<a href="retouching-generated-music-the-notation-editor.html" rel="prev"><span>Previous</span> Retouching generated music: the notation editor</a>
+<a href="changelog.html" rel="next"><span>Next</span> Changelog</a>
+      </nav>
+    </main>
+  </div>
+
+  <footer class="docs-foot">
+    <a href="../index.html">← Back to sonatum.ai</a>
+    <a href="supporting-workflows.md">This page in Markdown</a>
+    <a href="../llms-full.txt">The whole guide as text</a>
+  </footer>
+</body>
+</html>

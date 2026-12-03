@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contents — SONATUM User Guide</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The user guide of SONATUM 1.6.2: what it is, how to steer its generators, how to retouch what they write." />
+  <link rel="canonical" href="https://sonatum.ai/docs/" />
+  <link rel="alternate" type="text/markdown" href="index.md" title="This chapter in Markdown" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="../assets/img/icon.svg" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/docs.css" />
+</head>
+<body>
+  <header class="docs-bar">
+    <a class="docs-home" href="../index.html" title="Back to sonatum.ai"><img src="../assets/img/icon.svg" alt="" />SONATUM</a>
+    <span class="docs-sep" aria-hidden="true">/</span>
+    <a class="docs-title" href="index.html">User Guide</a>
+    <span class="docs-version">1.6.2 · 1 December 2026</span>
+    <a class="docs-get" href="https://www.musehub.com/app/sonatum-432" target="_blank" rel="noopener noreferrer">Get SONATUM</a>
+  </header>
+
+  <div class="docs-layout">
+    <nav class="docs-side" aria-label="Chapters">
+<ol class="docs-chapters">
+  <li><a href="index.html" aria-current="page">Contents</a></li>
+  <li><a href="quick-start-guide.html">Quick Start Guide</a></li>
+  <li><a href="what-sonatum-is-and-what-it-isnt.html">What SONATUM Is (and What It Isn’t)</a></li>
+  <li><a href="the-hard-part-thinking-music-in-processes-instead-of-notes.html">The hard part: thinking music in processes (instead of notes)</a></li>
+  <li><a href="getting-the-most-out-of-sonatum.html">Getting the most out of SONATUM</a></li>
+  <li><a href="retouching-generated-music-the-notation-editor.html">Retouching generated music: the notation editor</a></li>
+  <li><a href="supporting-workflows.html">Supporting Workflows</a></li>
+  <li><a href="changelog.html">Changelog</a></li>
+  <li><a href="glossary.html">Glossary</a></li>
+  <li><a href="acknowledgements.html">Acknowledgements</a></li>
+</ol>
+    </nav>
+    <main class="docs-main">
+
+      <article class="docs-content">
+<h1 id="table-of-contents">Table of Contents</h1>
+<ul>
+  <li id="toc-quick-start-guide"><a href="quick-start-guide.html#quick-start-guide">Quick Start Guide</a>
+  <ul>
+    <li id="toc-quick-start-guide--the-fastest-path-template-generate-listen-export"><a href="quick-start-guide.html#the-fastest-path-template-generate-listen-export">The Fastest Path: Template → Generate → Listen → Export</a>
+    <ul>
+      <li id="toc-quick-start-guide--the-fastest-path-template-generate-listen-export--1-load-a-template"><a href="quick-start-guide.html#the-fastest-path-template-generate-listen-export--1-load-a-template">1. Load a Template</a></li>
+      <li id="toc-quick-start-guide--the-fastest-path-template-generate-listen-export--2-generate-material"><a href="quick-start-guide.html#the-fastest-path-template-generate-listen-export--2-generate-material">2. Generate Material</a></li>
+      <li id="toc-quick-start-guide--the-fastest-path-template-generate-listen-export--3-listen"><a href="quick-start-guide.html#the-fastest-path-template-generate-listen-export--3-listen">3. Listen</a></li>
+      <li id="toc-quick-start-guide--the-fastest-path-template-generate-listen-export--4-iterate-or-refine"><a href="quick-start-guide.html#the-fastest-path-template-generate-listen-export--4-iterate-or-refine">4. Iterate or Refine</a></li>
+      <li id="toc-quick-start-guide--the-fastest-path-template-generate-listen-export--5-export-when-ready"><a href="quick-start-guide.html#the-fastest-path-template-generate-listen-export--5-export-when-ready">5. Export When Ready</a></li>
+    </ul></li>
+    <li id="toc-quick-start-guide--whats-next"><a href="quick-start-guide.html#whats-next">What's Next?</a></li>
+  </ul></li>
+  <li id="toc-what-sonatum-is-and-what-it-isnt"><a href="what-sonatum-is-and-what-it-isnt.html#what-sonatum-is-and-what-it-isnt">What SONATUM Is (and What It Isn’t)</a>
+  <ul>
+    <li id="toc-what-sonatum-is-and-what-it-isnt--why-sonatum-exists"><a href="what-sonatum-is-and-what-it-isnt.html#why-sonatum-exists">Why SONATUM Exists</a></li>
+    <li id="toc-what-sonatum-is-and-what-it-isnt--how-sonatum-fits-into-a-composers-workflow"><a href="what-sonatum-is-and-what-it-isnt.html#how-sonatum-fits-into-a-composers-workflow">How SONATUM Fits into a Composer’s Workflow</a></li>
+  </ul></li>
+  <li id="toc-the-hard-part-thinking-music-in-processes-instead-of-notes"><a href="the-hard-part-thinking-music-in-processes-instead-of-notes.html#the-hard-part-thinking-music-in-processes-instead-of-notes">The hard part: thinking music in processes (instead of notes)</a>
+  <ul>
+    <li id="toc-the-hard-part-thinking-music-in-processes-instead-of-notes--why-this-is-still-music"><a href="the-hard-part-thinking-music-in-processes-instead-of-notes.html#why-this-is-still-music">Why this is still music</a></li>
+    <li id="toc-the-hard-part-thinking-music-in-processes-instead-of-notes--understanding-generated-music-in-principle"><a href="the-hard-part-thinking-music-in-processes-instead-of-notes.html#understanding-generated-music-in-principle">Understanding generated music, in principle</a>
+    <ul>
+      <li id="toc-the-hard-part-thinking-music-in-processes-instead-of-notes--understanding-generated-music-in-principle--sections-matter"><a href="the-hard-part-thinking-music-in-processes-instead-of-notes.html#understanding-generated-music-in-principle--sections-matter">Sections matter</a></li>
+    </ul></li>
+    <li id="toc-the-hard-part-thinking-music-in-processes-instead-of-notes--understanding-compositional-classes"><a href="the-hard-part-thinking-music-in-processes-instead-of-notes.html#understanding-compositional-classes">Understanding compositional classes</a>
+    <ul>
+      <li id="toc-the-hard-part-thinking-music-in-processes-instead-of-notes--understanding-compositional-classes--why-results-change-from-one-generation-to-the-next"><a href="the-hard-part-thinking-music-in-processes-instead-of-notes.html#understanding-compositional-classes--why-results-change-from-one-generation-to-the-next">Why results change from one generation to the next</a></li>
+      <li id="toc-the-hard-part-thinking-music-in-processes-instead-of-notes--understanding-compositional-classes--context-matters"><a href="the-hard-part-thinking-music-in-processes-instead-of-notes.html#understanding-compositional-classes--context-matters">Context matters</a></li>
+    </ul></li>
+    <li id="toc-the-hard-part-thinking-music-in-processes-instead-of-notes--what-to-take-away"><a href="the-hard-part-thinking-music-in-processes-instead-of-notes.html#what-to-take-away">What to take away</a></li>
+  </ul></li>
+  <li id="toc-getting-the-most-out-of-sonatum"><a href="getting-the-most-out-of-sonatum.html#getting-the-most-out-of-sonatum">Getting the most out of SONATUM</a>
+  <ul>
+    <li id="toc-getting-the-most-out-of-sonatum--common-knowledge"><a href="getting-the-most-out-of-sonatum.html#common-knowledge">Common knowledge</a>
+    <ul>
+      <li id="toc-getting-the-most-out-of-sonatum--common-knowledge--biases-tendencies-and-limits"><a href="getting-the-most-out-of-sonatum.html#common-knowledge--biases-tendencies-and-limits">Biases, tendencies, and limits</a></li>
+      <li id="toc-getting-the-most-out-of-sonatum--common-knowledge--work-principles"><a href="getting-the-most-out-of-sonatum.html#common-knowledge--work-principles">Work principles</a></li>
+      <li id="toc-getting-the-most-out-of-sonatum--common-knowledge--deciding-what-to-keep"><a href="getting-the-most-out-of-sonatum.html#common-knowledge--deciding-what-to-keep">Deciding what to keep</a></li>
+      <li id="toc-getting-the-most-out-of-sonatum--common-knowledge--tips-for-effective-generating"><a href="getting-the-most-out-of-sonatum.html#common-knowledge--tips-for-effective-generating">Tips for effective generating</a></li>
+    </ul></li>
+    <li id="toc-getting-the-most-out-of-sonatum--the-multiline-generator"><a href="getting-the-most-out-of-sonatum.html#the-multiline-generator">The Multiline Generator</a>
+    <ul>
+      <li id="toc-getting-the-most-out-of-sonatum--the-multiline-generator--what-it-is-good-at"><a href="getting-the-most-out-of-sonatum.html#the-multiline-generator--what-it-is-good-at">What it is good at</a></li>
+      <li id="toc-getting-the-most-out-of-sonatum--the-multiline-generator--parameters"><a href="getting-the-most-out-of-sonatum.html#the-multiline-generator--parameters">Parameters</a></li>
+      <li id="toc-getting-the-most-out-of-sonatum--the-multiline-generator--working-with-animation"><a href="getting-the-most-out-of-sonatum.html#the-multiline-generator--working-with-animation">Working with animation</a></li>
+      <li id="toc-getting-the-most-out-of-sonatum--the-multiline-generator--good-practice"><a href="getting-the-most-out-of-sonatum.html#the-multiline-generator--good-practice">Good practice</a></li>
+      <li id="toc-getting-the-most-out-of-sonatum--the-multiline-generator--limitations-gotchas"><a href="getting-the-most-out-of-sonatum.html#the-multiline-generator--limitations-gotchas">Limitations & gotchas</a></li>
+    </ul></li>
+    <li id="toc-getting-the-most-out-of-sonatum--the-atonal-line-generator"><a href="getting-the-most-out-of-sonatum.html#the-atonal-line-generator">The Atonal Line Generator</a>
+    <ul>
+      <li id="toc-getting-the-most-out-of-sonatum--the-atonal-line-generator--parameters"><a href="getting-the-most-out-of-sonatum.html#the-atonal-line-generator--parameters">Parameters</a></li>
+      <li id="toc-getting-the-most-out-of-sonatum--the-atonal-line-generator--good-practice"><a href="getting-the-most-out-of-sonatum.html#the-atonal-line-generator--good-practice">Good practice</a></li>
+      <li id="toc-getting-the-most-out-of-sonatum--the-atonal-line-generator--limitations-gotchas"><a href="getting-the-most-out-of-sonatum.html#the-atonal-line-generator--limitations-gotchas">Limitations & gotchas</a></li>
+    </ul></li>
+    <li id="toc-getting-the-most-out-of-sonatum--the-atonal-harmony-generator"><a href="getting-the-most-out-of-sonatum.html#the-atonal-harmony-generator">The Atonal Harmony Generator</a>
+    <ul>
+      <li id="toc-getting-the-most-out-of-sonatum--the-atonal-harmony-generator--parameters"><a href="getting-the-most-out-of-sonatum.html#the-atonal-harmony-generator--parameters">Parameters</a></li>
+      <li id="toc-getting-the-most-out-of-sonatum--the-atonal-harmony-generator--good-practice"><a href="getting-the-most-out-of-sonatum.html#the-atonal-harmony-generator--good-practice">Good practice</a></li>
+      <li id="toc-getting-the-most-out-of-sonatum--the-atonal-harmony-generator--limitations-gotchas"><a href="getting-the-most-out-of-sonatum.html#the-atonal-harmony-generator--limitations-gotchas">Limitations & gotchas</a></li>
+    </ul></li>
+  </ul></li>
+  <li id="toc-retouching-generated-music-the-notation-editor"><a href="retouching-generated-music-the-notation-editor.html#retouching-generated-music-the-notation-editor">Retouching generated music: the notation editor</a>
+  <ul>
+    <li id="toc-retouching-generated-music-the-notation-editor--disclaimer-barebone-editing-by-contract"><a href="retouching-generated-music-the-notation-editor.html#disclaimer-barebone-editing-by-contract">Disclaimer: barebone editing by contract</a>
+    <ul>
+      <li id="toc-retouching-generated-music-the-notation-editor--disclaimer-barebone-editing-by-contract--when-editing-in-sonatum-makes-sense"><a href="retouching-generated-music-the-notation-editor.html#disclaimer-barebone-editing-by-contract--when-editing-in-sonatum-makes-sense">When editing in SONATUM makes sense</a></li>
+      <li id="toc-retouching-generated-music-the-notation-editor--disclaimer-barebone-editing-by-contract--when-exporting-is-the-better-choice"><a href="retouching-generated-music-the-notation-editor.html#disclaimer-barebone-editing-by-contract--when-exporting-is-the-better-choice">When exporting is the better choice</a></li>
+      <li id="toc-retouching-generated-music-the-notation-editor--disclaimer-barebone-editing-by-contract--tips-for-effective-editing"><a href="retouching-generated-music-the-notation-editor.html#disclaimer-barebone-editing-by-contract--tips-for-effective-editing">Tips for effective editing</a></li>
+    </ul></li>
+    <li id="toc-retouching-generated-music-the-notation-editor--understanding-how-sonatum-understands-music"><a href="retouching-generated-music-the-notation-editor.html#understanding-how-sonatum-understands-music">Understanding how SONATUM “understands” music</a>
+    <ul>
+      <li id="toc-retouching-generated-music-the-notation-editor--understanding-how-sonatum-understands-music--project-and-score"><a href="retouching-generated-music-the-notation-editor.html#understanding-how-sonatum-understands-music--project-and-score">Project and Score</a></li>
+      <li id="toc-retouching-generated-music-the-notation-editor--understanding-how-sonatum-understands-music--sections-where-generation-happens"><a href="retouching-generated-music-the-notation-editor.html#understanding-how-sonatum-understands-music--sections-where-generation-happens">Sections: where generation happens</a></li>
+      <li id="toc-retouching-generated-music-the-notation-editor--understanding-how-sonatum-understands-music--parts-instruments-not-occurrences"><a href="retouching-generated-music-the-notation-editor.html#understanding-how-sonatum-understands-music--parts-instruments-not-occurrences">Parts: instruments, not occurrences</a></li>
+      <li id="toc-retouching-generated-music-the-notation-editor--understanding-how-sonatum-understands-music--measures-shared-time-containers"><a href="retouching-generated-music-the-notation-editor.html#understanding-how-sonatum-understands-music--measures-shared-time-containers">Measures: shared time containers</a></li>
+      <li id="toc-retouching-generated-music-the-notation-editor--understanding-how-sonatum-understands-music--voices-fixed-polyphony-layers"><a href="retouching-generated-music-the-notation-editor.html#understanding-how-sonatum-understands-music--voices-fixed-polyphony-layers">Voices: fixed polyphony layers</a></li>
+      <li id="toc-retouching-generated-music-the-notation-editor--understanding-how-sonatum-understands-music--clusters-musical-events"><a href="retouching-generated-music-the-notation-editor.html#understanding-how-sonatum-understands-music--clusters-musical-events">Clusters: musical events</a></li>
+      <li id="toc-retouching-generated-music-the-notation-editor--understanding-how-sonatum-understands-music--notes-pitch-only"><a href="retouching-generated-music-the-notation-editor.html#understanding-how-sonatum-understands-music--notes-pitch-only">Notes: pitch only</a></li>
+      <li id="toc-retouching-generated-music-the-notation-editor--understanding-how-sonatum-understands-music--what-this-implies-for-editing"><a href="retouching-generated-music-the-notation-editor.html#understanding-how-sonatum-understands-music--what-this-implies-for-editing">What this implies for editing</a></li>
+    </ul></li>
+    <li id="toc-retouching-generated-music-the-notation-editor--essential-guide-changing-removing-nudging-and-adding-music"><a href="retouching-generated-music-the-notation-editor.html#essential-guide-changing-removing-nudging-and-adding-music">Essential guide: changing, removing, “nudging”, and adding music</a>
+    <ul>
+      <li id="toc-retouching-generated-music-the-notation-editor--essential-guide-changing-removing-nudging-and-adding-music--editing-existing-material"><a href="retouching-generated-music-the-notation-editor.html#essential-guide-changing-removing-nudging-and-adding-music--editing-existing-material">Editing existing material</a></li>
+      <li id="toc-retouching-generated-music-the-notation-editor--essential-guide-changing-removing-nudging-and-adding-music--moving-the-selection-from-the-keyboard"><a href="retouching-generated-music-the-notation-editor.html#essential-guide-changing-removing-nudging-and-adding-music--moving-the-selection-from-the-keyboard">Moving the selection from the keyboard</a></li>
+      <li id="toc-retouching-generated-music-the-notation-editor--essential-guide-changing-removing-nudging-and-adding-music--listening-to-part-of-the-score"><a href="retouching-generated-music-the-notation-editor.html#essential-guide-changing-removing-nudging-and-adding-music--listening-to-part-of-the-score">Listening to part of the score</a></li>
+      <li id="toc-retouching-generated-music-the-notation-editor--essential-guide-changing-removing-nudging-and-adding-music--deleting-vs-clearing"><a href="retouching-generated-music-the-notation-editor.html#essential-guide-changing-removing-nudging-and-adding-music--deleting-vs-clearing">Deleting vs. clearing</a></li>
+      <li id="toc-retouching-generated-music-the-notation-editor--essential-guide-changing-removing-nudging-and-adding-music--nudging-reordering-without-rewriting"><a href="retouching-generated-music-the-notation-editor.html#essential-guide-changing-removing-nudging-and-adding-music--nudging-reordering-without-rewriting">Nudging: reordering without rewriting</a></li>
+      <li id="toc-retouching-generated-music-the-notation-editor--essential-guide-changing-removing-nudging-and-adding-music--adding-material-containers-first"><a href="retouching-generated-music-the-notation-editor.html#essential-guide-changing-removing-nudging-and-adding-music--adding-material-containers-first">Adding material: containers first</a></li>
+    </ul></li>
+    <li id="toc-retouching-generated-music-the-notation-editor--what-to-take-away"><a href="retouching-generated-music-the-notation-editor.html#what-to-take-away">What to take away</a>
+    <ul>
+      <li id="toc-retouching-generated-music-the-notation-editor--what-to-take-away--musical-events-one-concept-three-appearances"><a href="retouching-generated-music-the-notation-editor.html#what-to-take-away--musical-events-one-concept-three-appearances">Musical events: one concept, three appearances</a></li>
+      <li id="toc-retouching-generated-music-the-notation-editor--what-to-take-away--time-is-flexible"><a href="retouching-generated-music-the-notation-editor.html#what-to-take-away--time-is-flexible">Time is flexible</a></li>
+      <li id="toc-retouching-generated-music-the-notation-editor--what-to-take-away--nudging-is-the-primary-editing-tool"><a href="retouching-generated-music-the-notation-editor.html#what-to-take-away--nudging-is-the-primary-editing-tool">Nudging is the primary editing tool</a></li>
+      <li id="toc-retouching-generated-music-the-notation-editor--what-to-take-away--copy-cut-and-paste-are-structural"><a href="retouching-generated-music-the-notation-editor.html#what-to-take-away--copy-cut-and-paste-are-structural">Copy, cut, and paste are structural</a></li>
+      <li id="toc-retouching-generated-music-the-notation-editor--what-to-take-away--measures-parts-sections-scope-matters"><a href="retouching-generated-music-the-notation-editor.html#what-to-take-away--measures-parts-sections-scope-matters">Measures, Parts, Sections: scope matters</a></li>
+      <li id="toc-retouching-generated-music-the-notation-editor--what-to-take-away--editing-philosophy"><a href="retouching-generated-music-the-notation-editor.html#what-to-take-away--editing-philosophy">Editing Philosophy</a></li>
+    </ul></li>
+  </ul></li>
+  <li id="toc-supporting-workflows"><a href="supporting-workflows.html#supporting-workflows">Supporting Workflows</a>
+  <ul>
+    <li id="toc-supporting-workflows--score-editing-aids"><a href="supporting-workflows.html#score-editing-aids">Score-Editing Aids</a></li>
+    <li id="toc-supporting-workflows--score-spacing"><a href="supporting-workflows.html#score-spacing">Score Spacing</a></li>
+    <li id="toc-supporting-workflows--transposing-material"><a href="supporting-workflows.html#transposing-material">Transposing Material</a>
+    <ul>
+      <li id="toc-supporting-workflows--transposing-material--typical-uses"><a href="supporting-workflows.html#transposing-material--typical-uses">Typical uses</a></li>
+      <li id="toc-supporting-workflows--transposing-material--parameters"><a href="supporting-workflows.html#transposing-material--parameters">Parameters</a></li>
+      <li id="toc-supporting-workflows--transposing-material--fixed-interval-shortcuts"><a href="supporting-workflows.html#transposing-material--fixed-interval-shortcuts">Fixed-interval shortcuts</a></li>
+      <li id="toc-supporting-workflows--transposing-material--gotchas-limitations"><a href="supporting-workflows.html#transposing-material--gotchas-limitations">Gotchas & limitations</a></li>
+    </ul></li>
+    <li id="toc-supporting-workflows--setting-and-toggling-pitches"><a href="supporting-workflows.html#setting-and-toggling-pitches">Setting and Toggling Pitches</a>
+    <ul>
+      <li id="toc-supporting-workflows--setting-and-toggling-pitches--gotchas-limitations"><a href="supporting-workflows.html#setting-and-toggling-pitches--gotchas-limitations">Gotchas & limitations</a></li>
+    </ul></li>
+    <li id="toc-supporting-workflows--scaling-pitch-content"><a href="supporting-workflows.html#scaling-pitch-content">Scaling Pitch Content</a>
+    <ul>
+      <li id="toc-supporting-workflows--scaling-pitch-content--what-scaling-means"><a href="supporting-workflows.html#scaling-pitch-content--what-scaling-means">What “scaling” means</a></li>
+      <li id="toc-supporting-workflows--scaling-pitch-content--strategies"><a href="supporting-workflows.html#scaling-pitch-content--strategies">Strategies</a></li>
+      <li id="toc-supporting-workflows--scaling-pitch-content--alignment-options"><a href="supporting-workflows.html#scaling-pitch-content--alignment-options">Alignment options</a></li>
+      <li id="toc-supporting-workflows--scaling-pitch-content--special-cases"><a href="supporting-workflows.html#scaling-pitch-content--special-cases">Special cases</a></li>
+      <li id="toc-supporting-workflows--scaling-pitch-content--gotchas-limitations"><a href="supporting-workflows.html#scaling-pitch-content--gotchas-limitations">Gotchas & limitations</a></li>
+    </ul></li>
+    <li id="toc-supporting-workflows--adjusting-durations"><a href="supporting-workflows.html#adjusting-durations">Adjusting Durations</a>
+    <ul>
+      <li id="toc-supporting-workflows--adjusting-durations--gotchas-limitations"><a href="supporting-workflows.html#adjusting-durations--gotchas-limitations">Gotchas & limitations</a></li>
+    </ul></li>
+    <li id="toc-supporting-workflows--templates-saving-and-exporting"><a href="supporting-workflows.html#templates-saving-and-exporting">Templates, Saving, and Exporting</a>
+    <ul>
+      <li id="toc-supporting-workflows--templates-saving-and-exporting--templates"><a href="supporting-workflows.html#templates-saving-and-exporting--templates">Templates</a></li>
+      <li id="toc-supporting-workflows--templates-saving-and-exporting--save-vs-export"><a href="supporting-workflows.html#templates-saving-and-exporting--save-vs-export">Save vs. Export</a></li>
+      <li id="toc-supporting-workflows--templates-saving-and-exporting--file-types"><a href="supporting-workflows.html#templates-saving-and-exporting--file-types">File Types</a></li>
+      <li id="toc-supporting-workflows--templates-saving-and-exporting--practical-advice"><a href="supporting-workflows.html#templates-saving-and-exporting--practical-advice">Practical advice</a></li>
+    </ul></li>
+  </ul></li>
+  <li id="toc-changelog"><a href="changelog.html#changelog">Changelog</a>
+  <ul>
+    <li id="toc-changelog--162"><a href="changelog.html#162">1.6.2</a>
+    <ul>
+      <li id="toc-changelog--162--new"><a href="changelog.html#162--new">New</a></li>
+      <li id="toc-changelog--162--improved"><a href="changelog.html#162--improved">Improved</a></li>
+      <li id="toc-changelog--162--fixed"><a href="changelog.html#162--fixed">Fixed</a></li>
+    </ul></li>
+    <li id="toc-changelog--161"><a href="changelog.html#161">1.6.1</a>
+    <ul>
+      <li id="toc-changelog--161--new"><a href="changelog.html#161--new">New</a></li>
+      <li id="toc-changelog--161--improved"><a href="changelog.html#161--improved">Improved</a></li>
+      <li id="toc-changelog--161--fixed"><a href="changelog.html#161--fixed">Fixed</a></li>
+    </ul></li>
+    <li id="toc-changelog--160"><a href="changelog.html#160">1.6.0</a>
+    <ul>
+      <li id="toc-changelog--160--new"><a href="changelog.html#160--new">New</a></li>
+      <li id="toc-changelog--160--improved"><a href="changelog.html#160--improved">Improved</a></li>
+      <li id="toc-changelog--160--fixed"><a href="changelog.html#160--fixed">Fixed</a></li>
+    </ul></li>
+    <li id="toc-changelog--159"><a href="changelog.html#159">1.5.9</a>
+    <ul>
+      <li id="toc-changelog--159--new"><a href="changelog.html#159--new">New</a></li>
+      <li id="toc-changelog--159--improved"><a href="changelog.html#159--improved">Improved</a></li>
+      <li id="toc-changelog--159--fixed"><a href="changelog.html#159--fixed">Fixed</a></li>
+    </ul></li>
+  </ul></li>
+  <li id="toc-glossary"><a href="glossary.html#glossary">Glossary</a></li>
+  <li id="toc-acknowledgements"><a href="acknowledgements.html#acknowledgements">Acknowledgements</a></li>
+</ul>
+      </article>
+      <nav class="docs-pager" aria-label="Previous and next">
+<a href="quick-start-guide.html" rel="next"><span>Next</span> Quick Start Guide</a>
+      </nav>
+    </main>
+  </div>
+
+  <footer class="docs-foot">
+    <a href="../index.html">← Back to sonatum.ai</a>
+    <a href="index.md">This page in Markdown</a>
+    <a href="../llms-full.txt">The whole guide as text</a>
+  </footer>
+</body>
+</html>

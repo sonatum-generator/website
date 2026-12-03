@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Quick Start Guide — SONATUM User Guide</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SONATUM is a stochastic music generation engine for contemporary composers." />
+  <link rel="canonical" href="https://sonatum.ai/docs/quick-start-guide.html" />
+  <link rel="alternate" type="text/markdown" href="quick-start-guide.md" title="This chapter in Markdown" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="../assets/img/icon.svg" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/docs.css" />
+</head>
+<body>
+  <header class="docs-bar">
+    <a class="docs-home" href="../index.html" title="Back to sonatum.ai"><img src="../assets/img/icon.svg" alt="" />SONATUM</a>
+    <span class="docs-sep" aria-hidden="true">/</span>
+    <a class="docs-title" href="index.html">User Guide</a>
+    <span class="docs-version">1.6.2 · 1 December 2026</span>
+    <a class="docs-get" href="https://www.musehub.com/app/sonatum-432" target="_blank" rel="noopener noreferrer">Get SONATUM</a>
+  </header>
+
+  <div class="docs-layout">
+    <nav class="docs-side" aria-label="Chapters">
+<ol class="docs-chapters">
+  <li><a href="index.html">Contents</a></li>
+  <li><a href="quick-start-guide.html" aria-current="page">Quick Start Guide</a></li>
+  <li><a href="what-sonatum-is-and-what-it-isnt.html">What SONATUM Is (and What It Isn’t)</a></li>
+  <li><a href="the-hard-part-thinking-music-in-processes-instead-of-notes.html">The hard part: thinking music in processes (instead of notes)</a></li>
+  <li><a href="getting-the-most-out-of-sonatum.html">Getting the most out of SONATUM</a></li>
+  <li><a href="retouching-generated-music-the-notation-editor.html">Retouching generated music: the notation editor</a></li>
+  <li><a href="supporting-workflows.html">Supporting Workflows</a></li>
+  <li><a href="changelog.html">Changelog</a></li>
+  <li><a href="glossary.html">Glossary</a></li>
+  <li><a href="acknowledgements.html">Acknowledgements</a></li>
+</ol>
+    </nav>
+    <main class="docs-main">
+
+      <article class="docs-content">
+<h1 id="quick-start-guide"><a class="anchor-mark" href="#quick-start-guide">§</a> Quick Start Guide <a href="index.html#toc-quick-start-guide" class="toc-link">[TOC]</a></h1>
+<p>SONATUM is a <strong>stochastic music generation engine</strong> for contemporary composers. It helps you test musical ideas quickly before committing to notation.</p>
+<p>This guide gets you from zero to audible material in under two minutes.</p>
+<hr>
+
+<h2 id="the-fastest-path-template-generate-listen-export"><a class="anchor-mark" href="#the-fastest-path-template-generate-listen-export">§</a> The Fastest Path: Template → Generate → Listen → Export <a href="index.html#toc-quick-start-guide--the-fastest-path-template-generate-listen-export" class="toc-link">[TOC]</a></h2>
+
+<h3 id="the-fastest-path-template-generate-listen-export--1-load-a-template"><a class="anchor-mark" href="#the-fastest-path-template-generate-listen-export--1-load-a-template">§</a> 1. Load a Template <a href="index.html#toc-quick-start-guide--the-fastest-path-template-generate-listen-export--1-load-a-template" class="toc-link">[TOC]</a></h3>
+<p><strong>File → Open from Template</strong></p>
+<p>Templates provide ready-to-use instrumentation (e.g., string quartet, wind quintet) with a Generator already bound to a Section and a preset loaded.</p>
+<p>Select any template. The Score, instrumentation, and Generator configuration load automatically.</p>
+<hr>
+
+<h3 id="the-fastest-path-template-generate-listen-export--2-generate-material"><a class="anchor-mark" href="#the-fastest-path-template-generate-listen-export--2-generate-material">§</a> 2. Generate Material <a href="index.html#toc-quick-start-guide--the-fastest-path-template-generate-listen-export--2-generate-material" class="toc-link">[TOC]</a></h3>
+<p>In the <strong>Project Structure</strong> panel (left side), expand <strong>Generators</strong>.</p>
+<p>Select the Generator node.</p>
+<p>In the Generator&#39;s editor panel, click <strong>Generate</strong>.</p>
+<p>Wait. Generation happens locally—no network, no cloud. Depending on complexity, this takes a few seconds.</p>
+<hr>
+
+<h3 id="the-fastest-path-template-generate-listen-export--3-listen"><a class="anchor-mark" href="#the-fastest-path-template-generate-listen-export--3-listen">§</a> 3. Listen <a href="index.html#toc-quick-start-guide--the-fastest-path-template-generate-listen-export--3-listen" class="toc-link">[TOC]</a></h3>
+<p>Press <strong>Play</strong> in the transport controls (or <code>⇧⌘Space</code>).</p>
+<p>SONATUM&#39;s onboard synthesizer renders the Score immediately. No external tools required.</p>
+<p><strong>Evaluate by ear:</strong> Does the process sustain interest? Does density feel right? Does tension build or collapse too early?</p>
+<hr>
+
+<h3 id="the-fastest-path-template-generate-listen-export--4-iterate-or-refine"><a class="anchor-mark" href="#the-fastest-path-template-generate-listen-export--4-iterate-or-refine">§</a> 4. Iterate or Refine <a href="index.html#toc-quick-start-guide--the-fastest-path-template-generate-listen-export--4-iterate-or-refine" class="toc-link">[TOC]</a></h3>
+<p><strong>If the material isn&#39;t useful yet:</strong></p>
+<ul>
+<li>Click <strong>Generate</strong> again for a new variant with the same settings (stochastic variation).</li>
+<li>Or click <strong>Configure</strong> to adjust parameters (density, range, rhythmic profile, envelope curves), then <strong>Generate</strong> again.</li>
+</ul>
+<p><strong>If the material is promising but needs adjustment:</strong></p>
+<p>Use the built-in score editor to retouch pitches, durations, or voicing. Select multiple elements for batch editing. The editor is minimal by design—sufficient for intervention, not for engraving.</p>
+<hr>
+
+<h3 id="the-fastest-path-template-generate-listen-export--5-export-when-ready"><a class="anchor-mark" href="#the-fastest-path-template-generate-listen-export--5-export-when-ready">§</a> 5. Export When Ready <a href="index.html#toc-quick-start-guide--the-fastest-path-template-generate-listen-export--5-export-when-ready" class="toc-link">[TOC]</a></h3>
+<p><strong>File → Export → MIDI</strong></p>
+<p>Import into your DAW or notation software and continue working there.</p>
+<p>SONATUM&#39;s job ends when the material has proven itself.</p>
+<hr>
+
+<h2 id="whats-next"><a class="anchor-mark" href="#whats-next">§</a> What's Next? <a href="index.html#toc-quick-start-guide--whats-next" class="toc-link">[TOC]</a></h2>
+<ul>
+<li>Explore the <strong>Multiline Generator</strong>&#39;s envelope editor for time-evolving parameters.</li>
+<li>Try multiple Generators bound to different Sections for structural contrast.</li>
+<li>Read the full user guide for deeper control over harmonic constraints, voice-leading models, and rhythmic articulation.</li>
+</ul>
+<hr>
+<p><strong>Remember:</strong> SONATUM is not a finished-piece generator. It&#39;s a <strong>decision surface</strong>. Generate fast, listen critically, iterate until the idea is worth writing.</p>
+
+
+      </article>
+      <nav class="docs-pager" aria-label="Previous and next">
+<a href="index.html" rel="prev"><span>Previous</span> Contents</a>
+<a href="what-sonatum-is-and-what-it-isnt.html" rel="next"><span>Next</span> What SONATUM Is (and What It Isn’t)</a>
+      </nav>
+    </main>
+  </div>
+
+  <footer class="docs-foot">
+    <a href="../index.html">← Back to sonatum.ai</a>
+    <a href="quick-start-guide.md">This page in Markdown</a>
+    <a href="../llms-full.txt">The whole guide as text</a>
+  </footer>
+</body>
+</html>

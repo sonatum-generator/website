@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>The hard part: thinking music in processes (instead of notes) — SONATUM User Guide</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SONATUM does not ask you to stop thinking musically." />
+  <link rel="canonical" href="https://sonatum.ai/docs/the-hard-part-thinking-music-in-processes-instead-of-notes.html" />
+  <link rel="alternate" type="text/markdown" href="the-hard-part-thinking-music-in-processes-instead-of-notes.md" title="This chapter in Markdown" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="../assets/img/icon.svg" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/docs.css" />
+</head>
+<body>
+  <header class="docs-bar">
+    <a class="docs-home" href="../index.html" title="Back to sonatum.ai"><img src="../assets/img/icon.svg" alt="" />SONATUM</a>
+    <span class="docs-sep" aria-hidden="true">/</span>
+    <a class="docs-title" href="index.html">User Guide</a>
+    <span class="docs-version">1.6.2 · 1 December 2026</span>
+    <a class="docs-get" href="https://www.musehub.com/app/sonatum-432" target="_blank" rel="noopener noreferrer">Get SONATUM</a>
+  </header>
+
+  <div class="docs-layout">
+    <nav class="docs-side" aria-label="Chapters">
+<ol class="docs-chapters">
+  <li><a href="index.html">Contents</a></li>
+  <li><a href="quick-start-guide.html">Quick Start Guide</a></li>
+  <li><a href="what-sonatum-is-and-what-it-isnt.html">What SONATUM Is (and What It Isn’t)</a></li>
+  <li><a href="the-hard-part-thinking-music-in-processes-instead-of-notes.html" aria-current="page">The hard part: thinking music in processes (instead of notes)</a></li>
+  <li><a href="getting-the-most-out-of-sonatum.html">Getting the most out of SONATUM</a></li>
+  <li><a href="retouching-generated-music-the-notation-editor.html">Retouching generated music: the notation editor</a></li>
+  <li><a href="supporting-workflows.html">Supporting Workflows</a></li>
+  <li><a href="changelog.html">Changelog</a></li>
+  <li><a href="glossary.html">Glossary</a></li>
+  <li><a href="acknowledgements.html">Acknowledgements</a></li>
+</ol>
+    </nav>
+    <main class="docs-main">
+
+      <article class="docs-content">
+<h1 id="the-hard-part-thinking-music-in-processes-instead-of-notes"><a class="anchor-mark" href="#the-hard-part-thinking-music-in-processes-instead-of-notes">§</a> The hard part: thinking music in processes (instead of notes) <a href="index.html#toc-the-hard-part-thinking-music-in-processes-instead-of-notes" class="toc-link">[TOC]</a></h1>
+<p>SONATUM does not ask you to stop thinking musically.<br>It asks you to shift <em>where</em> musical decisions are made.</p>
+<p>If you are used to composing note by note, this can feel unnatural at first.<br>This document exists to make that shift intelligible—and useful.</p>
+
+<h2 id="why-this-is-still-music"><a class="anchor-mark" href="#why-this-is-still-music">§</a> Why this is still music <a href="index.html#toc-the-hard-part-thinking-music-in-processes-instead-of-notes--why-this-is-still-music" class="toc-link">[TOC]</a></h2>
+<p>SONATUM is not a classic stochastic generator.</p>
+<p>It does not blindly emit notes, nor does it rely on arbitrary randomness dressed up as surprise. Its logic is much closer to what composition textbooks have described for decades: rules, tendencies, counterweights, and context-aware judgment.</p>
+<p>The underlying idea is likely known to you through your past studies of species counterpoint, harmonic progression, voice leading, or formal trajectory:</p>
+<blockquote>
+<p>music emerges from <em>regulated choice</em>, not from absolute freedom.</p>
+</blockquote>
+<p>SONATUM formalizes that idea.</p>
+<p>Instead of deciding <em>which</em> note comes next, you decide:</p>
+<ul>
+<li>how pitch should evolve,</li>
+<li>how dense or sparse the texture should be,</li>
+<li>how consonant or dissonant the result should tend to be,</li>
+<li>how strongly the present should respond to the past.</li>
+</ul>
+<p>Those decisions are musical. They simply operate at a different level of abstraction.</p>
+<p>This is not a departure from composition practice.<br>It is a compression of it.</p>
+
+<h2 id="understanding-generated-music-in-principle"><a class="anchor-mark" href="#understanding-generated-music-in-principle">§</a> Understanding generated music, in principle <a href="index.html#toc-the-hard-part-thinking-music-in-processes-instead-of-notes--understanding-generated-music-in-principle" class="toc-link">[TOC]</a></h2>
+<p>When you click <strong>Generate</strong>, SONATUM does not “compose a piece”.</p>
+<p>It performs a sequence of generation cycles, each one making a local musical decision under global guidance.</p>
+<p>At a high level, the workflow is this:</p>
+<ol>
+<li>The generator proposes candidate musical material based on its parameters.</li>
+<li>Each candidate is evaluated against musical criteria and contextual constraints.</li>
+<li>One candidate is selected and added to the growing musical context.</li>
+<li>The cycle repeats until the Section the Generator was bound to is filled.</li>
+<li>The result is consolidated and written into the Section, replacing any previous content.</li>
+</ol>
+<p>Internally, SONATUM works with abstract musical units rather than notated notes. These units carry information about pitch, duration and intended destination (instrument and voice).</p>
+<p>Only after generation is complete does SONATUM resolve these abstractions into conventional notation: adjacent identical pitches are consolidated, their durations merged, and material is distributed into Parts, Voices and Measures.</p>
+<p>This separation is intentional.</p>
+<p>It allows the system to reason musically <em>before</em> committing to notation—much like a composer thinking through an idea before writing it down.</p>
+
+<h3 id="understanding-generated-music-in-principle--sections-matter"><a class="anchor-mark" href="#understanding-generated-music-in-principle--sections-matter">§</a> Sections matter <a href="index.html#toc-the-hard-part-thinking-music-in-processes-instead-of-notes--understanding-generated-music-in-principle--sections-matter" class="toc-link">[TOC]</a></h3>
+<p>A <strong>Section</strong> is more than a structural container, because you <em>bind</em> Generators to Sections.</p>
+<p>A bound-to Section defines:</p>
+<ul>
+<li>where generation starts,</li>
+<li>where it must stop,</li>
+<li>and which Parts (instruments) are involved.</li>
+</ul>
+<p>When you generate, SONATUM writes <em>into the Section</em>, respecting its boundaries. Existing material inside that Section is overwritten; material outside it is untouched.</p>
+<p>This makes Sections the natural unit of experimentation: small enough to iterate on, large enough to hear <em>form</em> building up.</p>
+
+<h2 id="understanding-compositional-classes"><a class="anchor-mark" href="#understanding-compositional-classes">§</a> Understanding compositional classes <a href="index.html#toc-the-hard-part-thinking-music-in-processes-instead-of-notes--understanding-compositional-classes" class="toc-link">[TOC]</a></h2>
+<p>One of the most important ideas in SONATUM is that many pieces of music are different <em>instances</em> of the same underlying process.</p>
+<p>Consider these descriptions:</p>
+<ul>
+<li>“gradually rise in register, then collapse”</li>
+<li>“increase density and speed, then thin out”</li>
+<li>“move from instability to consonance”</li>
+<li>“start slow and sparse, end fast and saturated”</li>
+</ul>
+<p>These are not pieces.<br>They are <strong>compositional classes</strong>.</p>
+<p>SONATUM is designed to explore such classes by generating multiple concrete realizations of the same process.</p>
+
+<h3 id="understanding-compositional-classes--why-results-change-from-one-generation-to-the-next"><a class="anchor-mark" href="#understanding-compositional-classes--why-results-change-from-one-generation-to-the-next">§</a> Why results change from one generation to the next <a href="index.html#toc-the-hard-part-thinking-music-in-processes-instead-of-notes--understanding-compositional-classes--why-results-change-from-one-generation-to-the-next" class="toc-link">[TOC]</a></h3>
+<p>Even with identical settings, repeated generations will not produce identical results.</p>
+<p>This is not a bug. It is the point.</p>
+<p>SONATUM balances:</p>
+<ul>
+<li><strong>consistency</strong>, by respecting your constraints and tendencies,</li>
+<li><strong>variation</strong>, by allowing multiple valid solutions,</li>
+<li><strong>surprise</strong>, by avoiding deterministic repetition.</li>
+</ul>
+<p>If you get wildly different results, your constraints are likely too weak.<br>If you get nearly identical results, they may be too strong.</p>
+<p>Learning to place that balance is part of learning to use the tool.</p>
+
+<h3 id="understanding-compositional-classes--context-matters"><a class="anchor-mark" href="#understanding-compositional-classes--context-matters">§</a> Context matters <a href="index.html#toc-the-hard-part-thinking-music-in-processes-instead-of-notes--understanding-compositional-classes--context-matters" class="toc-link">[TOC]</a></h3>
+<p>SONATUM does not decide in isolation.</p>
+<p>Each generation step observes a <strong>context window</strong>: previously generated material influences what is considered acceptable next. This allows for continuity, reaction, and development over time.</p>
+<p>As a result:</p>
+<ul>
+<li>early decisions matter,</li>
+<li>local changes propagate,</li>
+<li>form emerges through accumulation, not planning alone.</li>
+</ul>
+
+<h2 id="what-to-take-away"><a class="anchor-mark" href="#what-to-take-away">§</a> What to take away <a href="index.html#toc-the-hard-part-thinking-music-in-processes-instead-of-notes--what-to-take-away" class="toc-link">[TOC]</a></h2>
+<p>Thinking in processes does not replace musical intuition.<br>It relocates it.</p>
+<p>Instead of asking:</p>
+<blockquote>
+<p>“What note should come next?”</p>
+</blockquote>
+<p>you ask:</p>
+<blockquote>
+<p>“What should <em>happen</em> next?”</p>
+</blockquote>
+<p>SONATUM answers by producing sound—not truth.<br>Your role remains unchanged: to listen, judge, discard, and commit.</p>
+<p>The difference is that you can now do that <em>sooner</em>.</p>
+
+
+      </article>
+      <nav class="docs-pager" aria-label="Previous and next">
+<a href="what-sonatum-is-and-what-it-isnt.html" rel="prev"><span>Previous</span> What SONATUM Is (and What It Isn’t)</a>
+<a href="getting-the-most-out-of-sonatum.html" rel="next"><span>Next</span> Getting the most out of SONATUM</a>
+      </nav>
+    </main>
+  </div>
+
+  <footer class="docs-foot">
+    <a href="../index.html">← Back to sonatum.ai</a>
+    <a href="the-hard-part-thinking-music-in-processes-instead-of-notes.md">This page in Markdown</a>
+    <a href="../llms-full.txt">The whole guide as text</a>
+  </footer>
+</body>
+</html>

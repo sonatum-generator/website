@@ -1,0 +1,22 @@
+# SONATUM
+
+> SONATUM is a desktop application for macOS that helps art-music composers quickly prototype their musical ideas: its generators write music into a score, which the composer then retouches in its notation editor. Available on MuseHub: https://www.musehub.com/app/sonatum-432
+
+The user guide below is the one shipped with SONATUM 1.6.2, published 1 December 2026. Each chapter is a Markdown file; the same chapters are web pages at https://sonatum.ai/docs/.
+
+## User guide
+
+- [Quick Start Guide](https://sonatum.ai/docs/quick-start-guide.md): SONATUM is a stochastic music generation engine for contemporary composers.
+- [What SONATUM Is (and What It Isn’t)](https://sonatum.ai/docs/what-sonatum-is-and-what-it-isnt.md): SONATUM is a stochastic music generation engine built around art-music compositional practice, as codified in widely respected theoretical and pedagogical…
+- [The hard part: thinking music in processes (instead of notes)](https://sonatum.ai/docs/the-hard-part-thinking-music-in-processes-instead-of-notes.md): SONATUM does not ask you to stop thinking musically.
+- [Getting the most out of SONATUM](https://sonatum.ai/docs/getting-the-most-out-of-sonatum.md): The users who get the most out of SONATUM are not those who search for the “right settings”, but those who learn how to steer behavior and recognize useful…
+- [Retouching generated music: the notation editor](https://sonatum.ai/docs/retouching-generated-music-the-notation-editor.md): SONATUM includes a notation editor, but it is not a score editor in the traditional sense.
+- [Supporting Workflows](https://sonatum.ai/docs/supporting-workflows.md): SONATUM includes a small set of auxiliary tools meant to support decision-making, comparison, and structural exploration.
+- [Changelog](https://sonatum.ai/docs/changelog.md)
+- [Glossary](https://sonatum.ai/docs/glossary.md): Terms SONATUM uses in a sense of its own, each with the part of this guide that explains it.
+- [Acknowledgements](https://sonatum.ai/docs/acknowledgements.md): We rely on a number of open-source projects to provide specific features of SONATUM.
+
+## Optional
+
+- [The whole user guide in one file](https://sonatum.ai/llms-full.txt): every chapter above, in order
+- [SONATUM on MuseHub](https://www.musehub.com/app/sonatum-432): where SONATUM is downloaded

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Retouching generated music: the notation editor — SONATUM User Guide</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SONATUM includes a notation editor, but it is not a score editor in the traditional sense." />
+  <link rel="canonical" href="https://sonatum.ai/docs/retouching-generated-music-the-notation-editor.html" />
+  <link rel="alternate" type="text/markdown" href="retouching-generated-music-the-notation-editor.md" title="This chapter in Markdown" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="../assets/img/icon.svg" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/docs.css" />
+</head>
+<body>
+  <header class="docs-bar">
+    <a class="docs-home" href="../index.html" title="Back to sonatum.ai"><img src="../assets/img/icon.svg" alt="" />SONATUM</a>
+    <span class="docs-sep" aria-hidden="true">/</span>
+    <a class="docs-title" href="index.html">User Guide</a>
+    <span class="docs-version">1.6.2 · 1 December 2026</span>
+    <a class="docs-get" href="https://www.musehub.com/app/sonatum-432" target="_blank" rel="noopener noreferrer">Get SONATUM</a>
+  </header>
+
+  <div class="docs-layout">
+    <nav class="docs-side" aria-label="Chapters">
+<ol class="docs-chapters">
+  <li><a href="index.html">Contents</a></li>
+  <li><a href="quick-start-guide.html">Quick Start Guide</a></li>
+  <li><a href="what-sonatum-is-and-what-it-isnt.html">What SONATUM Is (and What It Isn’t)</a></li>
+  <li><a href="the-hard-part-thinking-music-in-processes-instead-of-notes.html">The hard part: thinking music in processes (instead of notes)</a></li>
+  <li><a href="getting-the-most-out-of-sonatum.html">Getting the most out of SONATUM</a></li>
+  <li><a href="retouching-generated-music-the-notation-editor.html" aria-current="page">Retouching generated music: the notation editor</a></li>
+  <li><a href="supporting-workflows.html">Supporting Workflows</a></li>
+  <li><a href="changelog.html">Changelog</a></li>
+  <li><a href="glossary.html">Glossary</a></li>
+  <li><a href="acknowledgements.html">Acknowledgements</a></li>
+</ol>
+    </nav>
+    <main class="docs-main">
+
+      <article class="docs-content">
+<h1 id="retouching-generated-music-the-notation-editor"><a class="anchor-mark" href="#retouching-generated-music-the-notation-editor">§</a> Retouching generated music: the notation editor <a href="index.html#toc-retouching-generated-music-the-notation-editor" class="toc-link">[TOC]</a></h1>
+
+<h2 id="disclaimer-barebone-editing-by-contract"><a class="anchor-mark" href="#disclaimer-barebone-editing-by-contract">§</a> Disclaimer: barebone editing by contract <a href="index.html#toc-retouching-generated-music-the-notation-editor--disclaimer-barebone-editing-by-contract" class="toc-link">[TOC]</a></h2>
+<p>SONATUM includes a notation editor, but it is <strong>not a score editor in the traditional sense</strong>.</p>
+<p>It exists to <strong>retouch generated material</strong>, not to author music from scratch.
+This is a deliberate design choice, not a missing feature.</p>
+<p>If you approach the editor as a finishing environment, you will be disappointed.
+If you approach it as a <strong>decision-support tool</strong>, it does exactly what it should.</p>
+<p>The in-app editor is designed for <strong>touch-ups that help you decide whether the material is worth keeping</strong>:</p>
+<ul>
+<li>fix local pitch issues,</li>
+<li>adjust durations and ties,</li>
+<li>clarify rhythmic intent,</li>
+<li>correct obvious artifacts of generation,</li>
+<li>test small alternatives without regenerating.</li>
+</ul>
+<p>It is intentionally frugal, shallow, and forgiving.</p>
+<p>The editor is <strong>not</strong> meant for:</p>
+<ul>
+<li>long-form composition,</li>
+<li>engraving,</li>
+<li>complex rhythmic structures,</li>
+<li>articulation, dynamics, or expressive markings,</li>
+<li>final score preparation.</li>
+</ul>
+<p>If you find yourself shaping form, orchestrating extensively, or refining notation for performance, you are already past the point where SONATUM should remain involved.</p>
+
+<h3 id="disclaimer-barebone-editing-by-contract--when-editing-in-sonatum-makes-sense"><a class="anchor-mark" href="#disclaimer-barebone-editing-by-contract--when-editing-in-sonatum-makes-sense">§</a> When editing in SONATUM makes sense <a href="index.html#toc-retouching-generated-music-the-notation-editor--disclaimer-barebone-editing-by-contract--when-editing-in-sonatum-makes-sense" class="toc-link">[TOC]</a></h3>
+<p>Edit in-app when:</p>
+<ul>
+<li>the process is right, but details are slightly off,</li>
+<li>you want to audition small corrections quickly,</li>
+<li>regeneration would destroy useful context,</li>
+<li>you are still evaluating an idea.</li>
+</ul>
+<p>Editing at this stage is part of <strong>assessment</strong>, not commitment.</p>
+
+<h3 id="disclaimer-barebone-editing-by-contract--when-exporting-is-the-better-choice"><a class="anchor-mark" href="#disclaimer-barebone-editing-by-contract--when-exporting-is-the-better-choice">§</a> When exporting is the better choice <a href="index.html#toc-retouching-generated-music-the-notation-editor--disclaimer-barebone-editing-by-contract--when-exporting-is-the-better-choice" class="toc-link">[TOC]</a></h3>
+<p>Export and continue elsewhere when:</p>
+<ul>
+<li>the musical direction is confirmed,</li>
+<li>the material survives repeated listening,</li>
+<li>further work is no longer exploratory,</li>
+<li>engraving, orchestration, or mixing become current concerns.</li>
+</ul>
+<p>SONATUM’s job is finished at that point.</p>
+
+<h3 id="disclaimer-barebone-editing-by-contract--tips-for-effective-editing"><a class="anchor-mark" href="#disclaimer-barebone-editing-by-contract--tips-for-effective-editing">§</a> Tips for effective editing <a href="index.html#toc-retouching-generated-music-the-notation-editor--disclaimer-barebone-editing-by-contract--tips-for-effective-editing" class="toc-link">[TOC]</a></h3>
+<ul>
+<li>Edit sparingly; regenerate boldly.</li>
+<li>Fix symptoms only after addressing causes.</li>
+<li><em>Avoid polishing material you are still unsure about</em>.</li>
+<li>Use the editor to <em>test</em>, not to <em>rescue</em>.</li>
+</ul>
+<blockquote>
+<p>The notation editor is a <strong>transitional space</strong>: use it to progress from exploration to commitment, then move on.</p>
+</blockquote>
+
+<h2 id="understanding-how-sonatum-understands-music"><a class="anchor-mark" href="#understanding-how-sonatum-understands-music">§</a> Understanding how SONATUM “understands” music <a href="index.html#toc-retouching-generated-music-the-notation-editor--understanding-how-sonatum-understands-music" class="toc-link">[TOC]</a></h2>
+<p>SONATUM’s notation editor is built around a <strong>generation-first model</strong>.
+To use it effectively, it helps to understand a few structural assumptions
+that differ from traditional notation software.</p>
+<p>This is not a data model explanation.
+It is a <strong>mental model</strong> for editing without surprises.</p>
+
+<h3 id="understanding-how-sonatum-understands-music--project-and-score"><a class="anchor-mark" href="#understanding-how-sonatum-understands-music--project-and-score">§</a> Project and Score <a href="index.html#toc-retouching-generated-music-the-notation-editor--understanding-how-sonatum-understands-music--project-and-score" class="toc-link">[TOC]</a></h3>
+<p>A <strong>Project</strong> (<code>.sona</code>) is the outer container of your work.
+It holds both music and the Generators that produce it.</p>
+<p>The <strong>Score</strong> contains the music itself.
+Nothing outside the Score is audible.</p>
+<hr>
+
+<h3 id="understanding-how-sonatum-understands-music--sections-where-generation-happens"><a class="anchor-mark" href="#understanding-how-sonatum-understands-music--sections-where-generation-happens">§</a> Sections: where generation happens <a href="index.html#toc-retouching-generated-music-the-notation-editor--understanding-how-sonatum-understands-music--sections-where-generation-happens" class="toc-link">[TOC]</a></h3>
+<p>A <strong>Section</strong> is an addressable region of the Score.</p>
+<p>Generators write <strong>into Sections</strong>, overwriting existing content.</p>
+<p>Think of Sections as <strong>experimental zones</strong>:
+small enough to regenerate, large enough to hear form.</p>
+<p>Sections are independent in content, but identical in structure.</p>
+<hr>
+
+<h3 id="understanding-how-sonatum-understands-music--parts-instruments-not-occurrences"><a class="anchor-mark" href="#understanding-how-sonatum-understands-music--parts-instruments-not-occurrences">§</a> Parts: instruments, not occurrences <a href="index.html#toc-retouching-generated-music-the-notation-editor--understanding-how-sonatum-understands-music--parts-instruments-not-occurrences" class="toc-link">[TOC]</a></h3>
+<p>A <strong>Part</strong> represents an instrument instance.</p>
+<p>The same Part exists across all Sections.
+If you change an instrument, clef, or staff count,
+you change it everywhere.</p>
+<p>For instruments that use more than one clef, SONATUM adds clef changes wherever a passage would otherwise need many ledger lines, mid-measure if necessary.</p>
+<p>To control this, open the Part editor and set <strong>Clef strategy</strong>:</p>
+<ul>
+<li><strong>auto</strong> (default): uses the clefs chosen under <strong>Clef pool</strong>.</li>
+<li><strong>manual</strong>: one clef per staff, set under <strong>Clef(s)</strong>.</li>
+</ul>
+<p>Where even the best clef leaves a passage far above or below the staff, SONATUM uses an octave line: 8va or 15ma above, 8vb or 15mb below. The Notes keep their pitch; only where they are drawn changes. Singers&#39; Parts never get octave lines. To leave them out for a Part, clear <strong>Use octave lines</strong> in the Part editor.</p>
+<p>This is why SONATUM is consistent across generated material,
+and why Parts feel “global” while Sections feel “local”.</p>
+<p>Instruments of the same name (e.g., Violin 1 and Violin 2) stay together.
+Nudging one swaps it with its neighbour inside the group;
+at the group&#39;s edge, the whole group moves past the next instrument.</p>
+<hr>
+
+<h3 id="understanding-how-sonatum-understands-music--measures-shared-time-containers"><a class="anchor-mark" href="#understanding-how-sonatum-understands-music--measures-shared-time-containers">§</a> Measures: shared time containers <a href="index.html#toc-retouching-generated-music-the-notation-editor--understanding-how-sonatum-understands-music--measures-shared-time-containers" class="toc-link">[TOC]</a></h3>
+<p>Measures exist <strong>across Parts</strong>.</p>
+<p>Deleting, moving, copying or pasting a Measure in one Part affects all Parts.
+This enforces temporal alignment and avoids hidden desynchronization.</p>
+<p>Measures are <strong>elastic</strong>:
+they may be underfull or overfull.
+SONATUM adapts their effective duration automatically.</p>
+<p>Do not expect strict bar arithmetic here.
+Expect continuity.</p>
+<hr>
+
+<h3 id="understanding-how-sonatum-understands-music--voices-fixed-polyphony-layers"><a class="anchor-mark" href="#understanding-how-sonatum-understands-music--voices-fixed-polyphony-layers">§</a> Voices: fixed polyphony layers <a href="index.html#toc-retouching-generated-music-the-notation-editor--understanding-how-sonatum-understands-music--voices-fixed-polyphony-layers" class="toc-link">[TOC]</a></h3>
+<p>Each Part always has a fixed number of <strong>Voices</strong>
+(two per staff, whether they are used or not).</p>
+<p>Voices are not created or deleted.
+They are selected.</p>
+<p>This guarantees stable polyphony
+and avoids accidental structural edits while retouching.</p>
+<hr>
+
+<h3 id="understanding-how-sonatum-understands-music--clusters-musical-events"><a class="anchor-mark" href="#understanding-how-sonatum-understands-music--clusters-musical-events">§</a> Clusters: musical events <a href="index.html#toc-retouching-generated-music-the-notation-editor--understanding-how-sonatum-understands-music--clusters-musical-events" class="toc-link">[TOC]</a></h3>
+<p>A <strong>Cluster</strong> is the fundamental musical event.</p>
+<ul>
+<li>empty Cluster → rest</li>
+<li>one Note → note</li>
+<li>multiple Notes → chord</li>
+</ul>
+<p>Duration, dots (single and double), and tuplets belong to the Cluster,
+not to individual Notes.</p>
+<p>The editor offers only the dots a value can actually carry: the shortest durations cannot be dotted, because the time a dot adds must itself be writable as a note.</p>
+<p>Editing Clusters means editing <strong>events</strong>, not symbols.</p>
+<hr>
+
+<h3 id="understanding-how-sonatum-understands-music--notes-pitch-only"><a class="anchor-mark" href="#understanding-how-sonatum-understands-music--notes-pitch-only">§</a> Notes: pitch only <a href="index.html#toc-retouching-generated-music-the-notation-editor--understanding-how-sonatum-understands-music--notes-pitch-only" class="toc-link">[TOC]</a></h3>
+<p>A <strong>Note</strong> is a pitch element inside a Cluster.</p>
+<p>Notes know nothing about duration or rhythm.
+They only define pitch, octave, and ties.
+Ties apply only while there&#39;s a matching next Note; the setting itself is kept nevertheless.</p>
+<p>This separation is why SONATUM can consolidate,
+merge, or reshape generated material safely.</p>
+<hr>
+
+<h3 id="understanding-how-sonatum-understands-music--what-this-implies-for-editing"><a class="anchor-mark" href="#understanding-how-sonatum-understands-music--what-this-implies-for-editing">§</a> What this implies for editing <a href="index.html#toc-retouching-generated-music-the-notation-editor--understanding-how-sonatum-understands-music--what-this-implies-for-editing" class="toc-link">[TOC]</a></h3>
+<ul>
+<li>Edit <strong>locally</strong>, think <strong>globally</strong></li>
+<li>Expect structure to persist, content to change</li>
+<li>Fix events before fixing details</li>
+<li>If an edit propagates, it is by design</li>
+</ul>
+<p>SONATUM’s editor is optimized for <strong>retouching outcomes of processes</strong>,
+not for building notation atom by atom.</p>
+<p>Once the music stops being experimental,
+export it and move on.</p>
+
+<h2 id="essential-guide-changing-removing-nudging-and-adding-music"><a class="anchor-mark" href="#essential-guide-changing-removing-nudging-and-adding-music">§</a> Essential guide: changing, removing, “nudging”, and adding music <a href="index.html#toc-retouching-generated-music-the-notation-editor--essential-guide-changing-removing-nudging-and-adding-music" class="toc-link">[TOC]</a></h2>
+<p>SONATUM edits <strong>musical structure</strong>, not notation glyphs. All score editing follows a small set of consistent operations. Once understood, these apply everywhere.</p>
+
+<h3 id="essential-guide-changing-removing-nudging-and-adding-music--editing-existing-material"><a class="anchor-mark" href="#essential-guide-changing-removing-nudging-and-adding-music--editing-existing-material">§</a> Editing existing material <a href="index.html#toc-retouching-generated-music-the-notation-editor--essential-guide-changing-removing-nudging-and-adding-music--editing-existing-material" class="toc-link">[TOC]</a></h3>
+<p>To alter an existing musical element:</p>
+<ul>
+<li>select it either in the <strong>score</strong> or in the <strong>Project Structure</strong>;</li>
+<li>adjust its properties in the <strong>editor panel</strong> that becomes active.</li>
+</ul>
+<p>For some element types, <strong>batch editing</strong> is supported:</p>
+<ul>
+<li>select multiple compatible elements using standard multi-selection (Shift / Cmd / Option);</li>
+<li>shared properties can then be edited simultaneously in the editor panel.</li>
+</ul>
+<p>This procedure applies equally to pitch-related, time-related, and structural properties.</p>
+<hr>
+
+<h3 id="essential-guide-changing-removing-nudging-and-adding-music--moving-the-selection-from-the-keyboard"><a class="anchor-mark" href="#essential-guide-changing-removing-nudging-and-adding-music--moving-the-selection-from-the-keyboard">§</a> Moving the selection from the keyboard <a href="index.html#toc-retouching-generated-music-the-notation-editor--essential-guide-changing-removing-nudging-and-adding-music--moving-the-selection-from-the-keyboard" class="toc-link">[TOC]</a></h3>
+<p>The Score is a hierarchy, and the <strong>Selection</strong> menu lets you walk it without reaching for the mouse:</p>
+<ul>
+<li><strong>Select parent</strong> — <code>⌃⌘↑</code></li>
+<li><strong>Select first child</strong> — <code>⌃⌘↓</code></li>
+<li><strong>Select previous / next sibling</strong> — <code>⌃⌘←</code> and <code>⌃⌘→</code></li>
+</ul>
+<p>The sibling commands continue into the neighbouring container, which is the quickest way to walk a whole Voice Cluster by Cluster.</p>
+<p>Combined with the editor panel, this is usually the fastest way to audit generated material: step through it, and read each element&#39;s properties as it becomes selected.</p>
+<hr>
+
+<h3 id="essential-guide-changing-removing-nudging-and-adding-music--listening-to-part-of-the-score"><a class="anchor-mark" href="#essential-guide-changing-removing-nudging-and-adding-music--listening-to-part-of-the-score">§</a> Listening to part of the score <a href="index.html#toc-retouching-generated-music-the-notation-editor--essential-guide-changing-removing-nudging-and-adding-music--listening-to-part-of-the-score" class="toc-link">[TOC]</a></h3>
+<p>The <strong>Audition</strong> menu plays the whole Score, or what you have selected.</p>
+<p>Its first item — <code>⇧⌘Space</code>, or <strong>Play</strong> in the toolbar — reads the selection, picks a mode, and is labelled after it:</p>
+<ul>
+<li>several Measures or Voices, or several Clusters or Notes within one Voice: <strong>Play selection</strong>, only what is selected;</li>
+<li>Clusters or Notes spread over several Voices: <strong>Play from selection (filtered)</strong>, only those Voices, from the earliest selected element to the end;</li>
+<li>a single Note, Cluster, Voice, Measure or Section: <strong>Play from selection (all)</strong>, everything from there to the end;</li>
+<li>anything else, including a Part (an instrument, not a moment in time): <strong>Play all</strong>.</li>
+</ul>
+<p>While playback runs, the same item — and the same key — stops it, and its label says how:</p>
+<ul>
+<li>after a filtered playback, <strong>Stop and stay</strong>: the Clusters sounding at that moment become the selection, and the score stays where it is (with nothing sounding, the selection simply comes back);</li>
+<li>otherwise, <strong>Stop and return</strong>: the selection comes back, in view.</li>
+</ul>
+<p>The toolbar&#39;s <strong>Play</strong> and <strong>Stop</strong> buttons show the same names as tooltips.</p>
+<p>When the automatic choice is not the one you want, <strong>Audition → Advanced</strong> lists every mode. Two of them have keys of their own: <code>⌥⇧Space</code> for <strong>Play selection</strong>, <code>⌃⌘Space</code> for <strong>Play from selection (filtered)</strong>. These keys only start playback.</p>
+<p><strong>Audition → Long selection gaps</strong> decides what <em>Play selection</em> does with Measures holding nothing selected:</p>
+<ul>
+<li><strong>Skip</strong> drops them; shorter gaps still play as written;</li>
+<li><strong>Preserve</strong> plays them as silence.</li>
+</ul>
+<hr>
+
+<h3 id="essential-guide-changing-removing-nudging-and-adding-music--deleting-vs-clearing"><a class="anchor-mark" href="#essential-guide-changing-removing-nudging-and-adding-music--deleting-vs-clearing">§</a> Deleting vs. clearing <a href="index.html#toc-retouching-generated-music-the-notation-editor--essential-guide-changing-removing-nudging-and-adding-music--deleting-vs-clearing" class="toc-link">[TOC]</a></h3>
+<p>There are two distinct ways of removing material:</p>
+<ul>
+<li><p><strong>Delete</strong>  </p>
+<p>Removes the selected elements themselves.<br>Invoke via toolbar, context menu, or application menu.</p>
+</li>
+<li><p><strong>Clear</strong>, available for some element types.</p>
+<p>Removes the <em>content</em> of selected elements while preserving their structural position.<br>This is especially relevant for musical events (named <code>clusters</code>), where clearing pitch content preserves time.</p>
+</li>
+</ul>
+<p>Use <strong>Delete</strong> to reshape structure.<br>Use <strong>Clear</strong> to reshape sound without disturbing structure.</p>
+<hr>
+
+<h3 id="essential-guide-changing-removing-nudging-and-adding-music--nudging-reordering-without-rewriting"><a class="anchor-mark" href="#essential-guide-changing-removing-nudging-and-adding-music--nudging-reordering-without-rewriting">§</a> Nudging: reordering without rewriting <a href="index.html#toc-retouching-generated-music-the-notation-editor--essential-guide-changing-removing-nudging-and-adding-music--nudging-reordering-without-rewriting" class="toc-link">[TOC]</a></h3>
+<p>Nudging reorders existing material in time or hierarchy.</p>
+<ul>
+<li>select one or more elements in the score;</li>
+<li>invoke <strong>Nudge before</strong> or <strong>Nudge after</strong>.</li>
+</ul>
+<p>Nudging is the preferred way to:</p>
+<ul>
+<li>rearrange generated material,</li>
+<li>refine form,</li>
+<li>correct placement errors</li>
+</ul>
+<p>...without duplicating or re-entering music.</p>
+<hr>
+
+<h3 id="essential-guide-changing-removing-nudging-and-adding-music--adding-material-containers-first"><a class="anchor-mark" href="#essential-guide-changing-removing-nudging-and-adding-music--adding-material-containers-first">§</a> Adding material: containers first <a href="index.html#toc-retouching-generated-music-the-notation-editor--essential-guide-changing-removing-nudging-and-adding-music--adding-material-containers-first" class="toc-link">[TOC]</a></h3>
+<p>New elements are always added <strong>to a logical container</strong>:</p>
+<ul>
+<li>to add a Measure, select its parent Part;</li>
+<li>to add musical events (i.e., <code>clusters</code>), select a Voice;</li>
+<li>to add pitch, select an existing event; the new pitch goes above the chord in the upper voice, and below it in the lower voice.</li>
+</ul>
+<p>To add an element right beside an existing one instead, select it and invoke <strong>Insert before</strong> or <strong>Insert after</strong>: a Cluster (also from one of its Notes), a Measure (across all Parts), a Section, or a Part (of the same instrument, in every Section).</p>
+<p>This leads to an important, non-obvious principle:</p>
+<p><strong>Rests are not a separate type of element.</strong></p>
+<p>A rest is a <strong>musical event with no pitch content</strong>.</p>
+<ul>
+<li>a silent event exists as a container;</li>
+<li>adding pitch to it turns silence into sound;</li>
+<li>removing pitch turns sound back into silence.</li>
+</ul>
+<p>This design allows SONATUM to preserve time while freely transforming pitch content — an essential property when retouching generated music.</p>
+
+<h2 id="what-to-take-away"><a class="anchor-mark" href="#what-to-take-away">§</a> What to take away <a href="index.html#toc-retouching-generated-music-the-notation-editor--what-to-take-away" class="toc-link">[TOC]</a></h2>
+<p>This editor is designed for <strong>intervention</strong>, not inscription. You do not “write” music here in the traditional sense; you reshape, correct, and reorganize musical material, likely generated.</p>
+
+<h3 id="what-to-take-away--musical-events-one-concept-three-appearances"><a class="anchor-mark" href="#what-to-take-away--musical-events-one-concept-three-appearances">§</a> Musical events: one concept, three appearances <a href="index.html#toc-retouching-generated-music-the-notation-editor--what-to-take-away--musical-events-one-concept-three-appearances" class="toc-link">[TOC]</a></h3>
+<p>In SONATUM, notes, rests, and chords are the same kind of object.</p>
+<ul>
+<li>An event with no pitches appears as a rest.</li>
+<li>An event with one pitch appears as a note.</li>
+<li>An event with multiple pitches appears as a chord.</li>
+</ul>
+<p>This distinction matters because:</p>
+<ul>
+<li><strong>removing pitches preserves time</strong>;</li>
+<li><strong>removing the event reshapes time</strong>.</li>
+</ul>
+<p>Use this deliberately. Converting sound into silence is not the same as deleting structure.</p>
+<hr>
+
+<h3 id="what-to-take-away--time-is-flexible"><a class="anchor-mark" href="#what-to-take-away--time-is-flexible">§</a> Time is flexible <a href="index.html#toc-retouching-generated-music-the-notation-editor--what-to-take-away--time-is-flexible" class="toc-link">[TOC]</a></h3>
+<p>Measures define a <em>reference span</em>, not a hard container.</p>
+<ul>
+<li>Events may underfill or overfill a Measure.</li>
+<li>Unoccupied time is implicit and shown as ghost rests.</li>
+<li>Ghost rests are not errors and do not require fixing.</li>
+</ul>
+<p>Deleting events may cause later material to shift. Deleting pitch content does not.</p>
+<hr>
+
+<h3 id="what-to-take-away--nudging-is-the-primary-editing-tool"><a class="anchor-mark" href="#what-to-take-away--nudging-is-the-primary-editing-tool">§</a> Nudging is the primary editing tool <a href="index.html#toc-retouching-generated-music-the-notation-editor--what-to-take-away--nudging-is-the-primary-editing-tool" class="toc-link">[TOC]</a></h3>
+<p>Nudging reorders existing material without duplicating or destroying it.</p>
+<p>Use nudging to reshape generated material without regenerating it:</p>
+<ul>
+<li>reposition events (notes, chords, or rests);</li>
+<li>reorder Measures;</li>
+<li>rearrange Sections.</li>
+<li>rearrange Voices.</li>
+<li>change order of instruments in the Score (in every Section at once).</li>
+</ul>
+<p>Nudging can cross structural boundaries, which makes it a powerful form tool as well as a local correction mechanism.</p>
+<p>When reshaping material, <strong>nudge instead of copy–paste</strong>.</p>
+<hr>
+
+<h3 id="what-to-take-away--copy-cut-and-paste-are-structural"><a class="anchor-mark" href="#what-to-take-away--copy-cut-and-paste-are-structural">§</a> Copy, cut, and paste are structural <a href="index.html#toc-retouching-generated-music-the-notation-editor--what-to-take-away--copy-cut-and-paste-are-structural" class="toc-link">[TOC]</a></h3>
+<p>Copying and pasting operate on complete musical objects. Think of paste as <em>structural replacement or insertion</em>, not as a visual duplication.</p>
+<p>Key points:</p>
+<ul>
+<li>Source and target must be of compatible types.</li>
+<li>A Measure is copied and pasted whole, across all Parts. Its time signature and bar type travel with it; a time signature that would only repeat the one in force is dropped.</li>
+<li>Multiple paste modes are available:<ul>
+<li>overwrite,</li>
+<li>paste <em>into</em> (target must be a logical parent, e.g., select a Voice to paste a Cluster into it),</li>
+<li>paste <em>before</em> / <em>after</em>.</li>
+</ul>
+</li>
+<li>Multi-selection is supported.</li>
+<li>Commands are offered only where they apply: a Section&#39;s only Measure can be copied, not cut.</li>
+</ul>
+<hr>
+
+<h3 id="what-to-take-away--measures-parts-sections-scope-matters"><a class="anchor-mark" href="#what-to-take-away--measures-parts-sections-scope-matters">§</a> Measures, Parts, Sections: scope matters <a href="index.html#toc-retouching-generated-music-the-notation-editor--what-to-take-away--measures-parts-sections-scope-matters" class="toc-link">[TOC]</a></h3>
+<ul>
+<li>Measures exist across all Parts. Editing a Measure affects the entire Score vertically.</li>
+<li>Parts exist across all Sections. Editing a Part affects all Sections horizontally.</li>
+<li>Sections define bounded musical regions. They exist for large-scale rearrangement and (re)generation.</li>
+</ul>
+<hr>
+
+<h3 id="what-to-take-away--editing-philosophy"><a class="anchor-mark" href="#what-to-take-away--editing-philosophy">§</a> Editing Philosophy <a href="index.html#toc-retouching-generated-music-the-notation-editor--what-to-take-away--editing-philosophy" class="toc-link">[TOC]</a></h3>
+<p>SONATUM deliberately avoids deep notation workflows.</p>
+<p>Use the editor to:</p>
+<ul>
+<li>fix pitch content,</li>
+<li>adjust durations,</li>
+<li>rebalance texture,</li>
+<li>correct local voice-leading issues,</li>
+<li>prepare material for export.</li>
+</ul>
+<p>When notation detail becomes the goal, export and continue work in a dedicated environment.</p>
+<p>The editor is doing its job when it stays out of your way.</p>
+
+
+      </article>
+      <nav class="docs-pager" aria-label="Previous and next">
+<a href="getting-the-most-out-of-sonatum.html" rel="prev"><span>Previous</span> Getting the most out of SONATUM</a>
+<a href="supporting-workflows.html" rel="next"><span>Next</span> Supporting Workflows</a>
+      </nav>
+    </main>
+  </div>
+
+  <footer class="docs-foot">
+    <a href="../index.html">← Back to sonatum.ai</a>
+    <a href="retouching-generated-music-the-notation-editor.md">This page in Markdown</a>
+    <a href="../llms-full.txt">The whole guide as text</a>
+  </footer>
+</body>
+</html>

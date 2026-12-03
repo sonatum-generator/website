@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Glossary — SONATUM User Guide</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Terms SONATUM uses in a sense of its own, each with the part of this guide that explains it." />
+  <link rel="canonical" href="https://sonatum.ai/docs/glossary.html" />
+  <link rel="alternate" type="text/markdown" href="glossary.md" title="This chapter in Markdown" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="../assets/img/icon.svg" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/docs.css" />
+</head>
+<body>
+  <header class="docs-bar">
+    <a class="docs-home" href="../index.html" title="Back to sonatum.ai"><img src="../assets/img/icon.svg" alt="" />SONATUM</a>
+    <span class="docs-sep" aria-hidden="true">/</span>
+    <a class="docs-title" href="index.html">User Guide</a>
+    <span class="docs-version">1.6.2 · 1 December 2026</span>
+    <a class="docs-get" href="https://www.musehub.com/app/sonatum-432" target="_blank" rel="noopener noreferrer">Get SONATUM</a>
+  </header>
+
+  <div class="docs-layout">
+    <nav class="docs-side" aria-label="Chapters">
+<ol class="docs-chapters">
+  <li><a href="index.html">Contents</a></li>
+  <li><a href="quick-start-guide.html">Quick Start Guide</a></li>
+  <li><a href="what-sonatum-is-and-what-it-isnt.html">What SONATUM Is (and What It Isn’t)</a></li>
+  <li><a href="the-hard-part-thinking-music-in-processes-instead-of-notes.html">The hard part: thinking music in processes (instead of notes)</a></li>
+  <li><a href="getting-the-most-out-of-sonatum.html">Getting the most out of SONATUM</a></li>
+  <li><a href="retouching-generated-music-the-notation-editor.html">Retouching generated music: the notation editor</a></li>
+  <li><a href="supporting-workflows.html">Supporting Workflows</a></li>
+  <li><a href="changelog.html">Changelog</a></li>
+  <li><a href="glossary.html" aria-current="page">Glossary</a></li>
+  <li><a href="acknowledgements.html">Acknowledgements</a></li>
+</ol>
+    </nav>
+    <main class="docs-main">
+
+      <article class="docs-content">
+<h1 id="glossary"><a class="anchor-mark" href="#glossary">§</a> Glossary <a href="index.html#toc-glossary" class="toc-link">[TOC]</a></h1>
+<p>Terms SONATUM uses in a sense of its own, each with the part of this guide that explains it.</p>
+<table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Meaning</th>
+<th>Learn more</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Animated parameter</strong></td>
+<td>A Generator parameter whose value changes over the length of the Section it writes into, following an envelope, instead of holding one value throughout. Only the Multiline Generator has them.</td>
+<td><a href="getting-the-most-out-of-sonatum.html#the-multiline-generator--working-with-animation">§ <em>Working with animation</em></a></td>
+</tr>
+<tr>
+<td><strong>Binding</strong></td>
+<td>What ties a Generator to the music it writes. In the Generator&#39;s editor panel, Binding chooses which generator the node runs (the Multiline Generator, for instance), and Output connections lists the Sections it writes into; Generate stays unavailable until at least one Section is listed.</td>
+<td><a href="the-hard-part-thinking-music-in-processes-instead-of-notes.html#understanding-generated-music-in-principle--sections-matter">§ <em>Sections matter</em></a></td>
+</tr>
+<tr>
+<td><strong>Clear</strong></td>
+<td>Removes the content of the selected elements but keeps their place: cleared Clusters become rests and keep their time. Delete, by contrast, removes the elements themselves, and later material may shift.</td>
+<td><a href="retouching-generated-music-the-notation-editor.html#essential-guide-changing-removing-nudging-and-adding-music--deleting-vs-clearing">§ <em>Deleting vs. clearing</em></a></td>
+</tr>
+<tr>
+<td><strong>Clef strategy</strong></td>
+<td>A Part setting that decides how its clefs are chosen. With auto, the default for instruments that use more than one clef, SONATUM changes clef wherever a passage would otherwise need many ledger lines, mid-measure if necessary, choosing from the Part&#39;s Clef pool; with manual, each staff keeps the one clef set for it.</td>
+<td><a href="retouching-generated-music-the-notation-editor.html#understanding-how-sonatum-understands-music--parts-instruments-not-occurrences">§ <em>Parts: instruments, not occurrences</em></a></td>
+</tr>
+<tr>
+<td><strong>Cluster</strong></td>
+<td>One musical event in a Voice, not a tone cluster: with no Notes it is a rest, with one Note a note, with several a chord. Duration, dots and tuplets belong to the Cluster, not to its Notes.</td>
+<td><a href="retouching-generated-music-the-notation-editor.html#understanding-how-sonatum-understands-music--clusters-musical-events">§ <em>Clusters: musical events</em></a></td>
+</tr>
+<tr>
+<td><strong>Compositional class</strong></td>
+<td>A family of pieces that realize the same process, such as &quot;gradually rise in register, then collapse&quot;. Generating again with the same settings gives another member of the same class.</td>
+<td><a href="the-hard-part-thinking-music-in-processes-instead-of-notes.html#understanding-compositional-classes">§ <em>Understanding compositional classes</em></a></td>
+</tr>
+<tr>
+<td><strong>Context window</strong></td>
+<td>The stretch of already generated music a Generator takes into account when choosing what comes next. Its size is the Analysis Window parameter.</td>
+<td><a href="the-hard-part-thinking-music-in-processes-instead-of-notes.html#understanding-compositional-classes--context-matters">§ <em>Context matters</em></a></td>
+</tr>
+<tr>
+<td><strong>Diatonic transposition</strong></td>
+<td>Transposition by staff steps: the written interval is the one you asked for, and its exact size follows the material. There is no key or mode involved, so it is not transposition within a scale.</td>
+<td><a href="supporting-workflows.html#transposing-material">§ <em>Transposing Material</em></a></td>
+</tr>
+<tr>
+<td><strong>Generator</strong></td>
+<td>A node of the Project, listed under Generators in the Project Structure panel, that writes music into the Sections bound to it. Generating again overwrites the previous result.</td>
+<td><a href="getting-the-most-out-of-sonatum.html">§ <em>Getting the most out of SONATUM</em></a></td>
+</tr>
+<tr>
+<td><strong>Ghost rest</strong></td>
+<td>A faint rest SONATUM draws where a Voice leaves part of a Measure, or of a tuplet, unfilled. It is not part of the Project: it cannot be selected or edited, and needs no fixing.</td>
+<td><a href="retouching-generated-music-the-notation-editor.html#what-to-take-away--time-is-flexible">§ <em>Time is flexible</em></a></td>
+</tr>
+<tr>
+<td><strong>Measure</strong></td>
+<td>One bar of one Part, holding its Voices. The Measures at the same position in a Section belong together: inserting, deleting, moving, copying or pasting a Measure in one Part does the same in every Part.</td>
+<td><a href="retouching-generated-music-the-notation-editor.html#understanding-how-sonatum-understands-music--measures-shared-time-containers">§ <em>Measures: shared time containers</em></a></td>
+</tr>
+<tr>
+<td><strong>Note</strong></td>
+<td>One pitch inside a Cluster, with its octave and tie, but no duration of its own. A tie applies only while the next Cluster in the Voice holds the same pitch; the setting is kept even when it does not.</td>
+<td><a href="retouching-generated-music-the-notation-editor.html#understanding-how-sonatum-understands-music--notes-pitch-only">§ <em>Notes: pitch only</em></a></td>
+</tr>
+<tr>
+<td><strong>Nudge</strong></td>
+<td>Moves the selected elements before or after their neighbours, without copying or re-entering anything: Clusters, Voices, Measures, Sections, and Parts (the order of instruments, in every Section at once). Nudging can cross structural boundaries.</td>
+<td><a href="retouching-generated-music-the-notation-editor.html#essential-guide-changing-removing-nudging-and-adding-music--nudging-reordering-without-rewriting">§ <em>Nudging: reordering without rewriting</em></a></td>
+</tr>
+<tr>
+<td><strong>Octave line</strong></td>
+<td>An 8va or 15ma line above, or 8vb or 15mb below, that SONATUM adds by itself where even the best clef leaves a passage far from the staff. The notes keep their pitch, only where they are drawn changes; singers&#39; Parts never get them, and clearing Use octave lines in the Part editor leaves them out.</td>
+<td><a href="retouching-generated-music-the-notation-editor.html#understanding-how-sonatum-understands-music--parts-instruments-not-occurrences">§ <em>Parts: instruments, not occurrences</em></a></td>
+</tr>
+<tr>
+<td><strong>Overfull Measure</strong></td>
+<td>A Measure holding more music than its time signature. SONATUM does not push the excess into the next Measure: the Measure simply lasts longer, in every Part, and the shorter Voices are filled out with ghost rests.</td>
+<td><a href="retouching-generated-music-the-notation-editor.html#understanding-how-sonatum-understands-music--measures-shared-time-containers">§ <em>Measures: shared time containers</em></a></td>
+</tr>
+<tr>
+<td><strong>Part</strong></td>
+<td>One instrument of the Score, with its staves and clefs. Every Section holds the same Parts: the music differs from Section to Section, but changing a Part&#39;s instrument, clefs or staff count, or nudging it, changes it in every Section.</td>
+<td><a href="retouching-generated-music-the-notation-editor.html#understanding-how-sonatum-understands-music--parts-instruments-not-occurrences">§ <em>Parts: instruments, not occurrences</em></a></td>
+</tr>
+<tr>
+<td><strong>Project</strong></td>
+<td>One piece of work, saved as a <code>.sona</code> file: it holds the Score and the Generators that write into it.</td>
+<td><a href="retouching-generated-music-the-notation-editor.html#understanding-how-sonatum-understands-music--project-and-score">§ <em>Project and Score</em></a></td>
+</tr>
+<tr>
+<td><strong>Rest</strong></td>
+<td>Not an element of its own, but a Cluster with no Notes. Adding a pitch to it turns it into a note, and removing a Cluster&#39;s last pitch turns it back into a rest, in both cases without changing its duration.</td>
+<td><a href="retouching-generated-music-the-notation-editor.html#essential-guide-changing-removing-nudging-and-adding-music--adding-material-containers-first">§ <em>Adding material: containers first</em></a></td>
+</tr>
+<tr>
+<td><strong>Score</strong></td>
+<td>The music of a Project, divided into Sections. Nothing outside the Score is audible.</td>
+<td><a href="retouching-generated-music-the-notation-editor.html#understanding-how-sonatum-understands-music--project-and-score">§ <em>Project and Score</em></a></td>
+</tr>
+<tr>
+<td><strong>Section</strong></td>
+<td>A stretch of the Score, made of consecutive Measures, that Generators write into: generating overwrites what is inside the Section and leaves the rest of the Score untouched. Sections differ in content but hold the same Parts.</td>
+<td><a href="the-hard-part-thinking-music-in-processes-instead-of-notes.html#understanding-generated-music-in-principle--sections-matter">§ <em>Sections matter</em></a> and <a href="retouching-generated-music-the-notation-editor.html#understanding-how-sonatum-understands-music--sections-where-generation-happens">§ <em>Sections: where generation happens</em></a></td>
+</tr>
+<tr>
+<td><strong>Seeded randomness</strong></td>
+<td>A Multiline Generator setting that makes a generation repeatable: with it on, the same Random Seed and the same parameters give the same music every time, and another seed gives an alternative you can return to. A new version of SONATUM may realize the same seed differently.</td>
+<td><a href="getting-the-most-out-of-sonatum.html#the-multiline-generator">§ <em>The Multiline Generator</em></a></td>
+</tr>
+<tr>
+<td><strong>Sounding pitch</strong></td>
+<td>How all music in SONATUM is written, transposing instruments included; the transposition the Part editor shows is for information only.</td>
+<td><a href="supporting-workflows.html#transposing-material">§ <em>Transposing Material</em></a></td>
+</tr>
+<tr>
+<td><strong>Underfull Measure</strong></td>
+<td>A Measure whose Voices hold less music than its time signature. The remainder shows as ghost rests and plays as silence; nothing needs fixing.</td>
+<td><a href="retouching-generated-music-the-notation-editor.html#what-to-take-away--time-is-flexible">§ <em>Time is flexible</em></a></td>
+</tr>
+<tr>
+<td><strong>Voice</strong></td>
+<td>One of the two rhythmic lines of each staff, in every Measure. A Voice may hold chords, so it is not a voice in the part-writing sense; Voices are never added or deleted, only selected, and an unused one stays empty.</td>
+<td><a href="retouching-generated-music-the-notation-editor.html#understanding-how-sonatum-understands-music--voices-fixed-polyphony-layers">§ <em>Voices: fixed polyphony layers</em></a></td>
+</tr>
+</tbody></table>
+
+
+      </article>
+      <nav class="docs-pager" aria-label="Previous and next">
+<a href="changelog.html" rel="prev"><span>Previous</span> Changelog</a>
+<a href="acknowledgements.html" rel="next"><span>Next</span> Acknowledgements</a>
+      </nav>
+    </main>
+  </div>
+
+  <footer class="docs-foot">
+    <a href="../index.html">← Back to sonatum.ai</a>
+    <a href="glossary.md">This page in Markdown</a>
+    <a href="../llms-full.txt">The whole guide as text</a>
+  </footer>
+</body>
+</html>

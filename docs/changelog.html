@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Changelog — SONATUM User Guide</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="" />
+  <link rel="canonical" href="https://sonatum.ai/docs/changelog.html" />
+  <link rel="alternate" type="text/markdown" href="changelog.md" title="This chapter in Markdown" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="../assets/img/icon.svg" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/docs.css" />
+</head>
+<body>
+  <header class="docs-bar">
+    <a class="docs-home" href="../index.html" title="Back to sonatum.ai"><img src="../assets/img/icon.svg" alt="" />SONATUM</a>
+    <span class="docs-sep" aria-hidden="true">/</span>
+    <a class="docs-title" href="index.html">User Guide</a>
+    <span class="docs-version">1.6.2 · 1 December 2026</span>
+    <a class="docs-get" href="https://www.musehub.com/app/sonatum-432" target="_blank" rel="noopener noreferrer">Get SONATUM</a>
+  </header>
+
+  <div class="docs-layout">
+    <nav class="docs-side" aria-label="Chapters">
+<ol class="docs-chapters">
+  <li><a href="index.html">Contents</a></li>
+  <li><a href="quick-start-guide.html">Quick Start Guide</a></li>
+  <li><a href="what-sonatum-is-and-what-it-isnt.html">What SONATUM Is (and What It Isn’t)</a></li>
+  <li><a href="the-hard-part-thinking-music-in-processes-instead-of-notes.html">The hard part: thinking music in processes (instead of notes)</a></li>
+  <li><a href="getting-the-most-out-of-sonatum.html">Getting the most out of SONATUM</a></li>
+  <li><a href="retouching-generated-music-the-notation-editor.html">Retouching generated music: the notation editor</a></li>
+  <li><a href="supporting-workflows.html">Supporting Workflows</a></li>
+  <li><a href="changelog.html" aria-current="page">Changelog</a></li>
+  <li><a href="glossary.html">Glossary</a></li>
+  <li><a href="acknowledgements.html">Acknowledgements</a></li>
+</ol>
+    </nav>
+    <main class="docs-main">
+
+      <article class="docs-content">
+<h1 id="changelog"><a class="anchor-mark" href="#changelog">§</a> Changelog <a href="index.html#toc-changelog" class="toc-link">[TOC]</a></h1>
+
+<h2 id="162"><a class="anchor-mark" href="#162">§</a> 1.6.2 <a href="index.html#toc-changelog--162" class="toc-link">[TOC]</a></h2>
+
+<h3 id="162--new"><a class="anchor-mark" href="#162--new">§</a> New <a href="index.html#toc-changelog--162--new" class="toc-link">[TOC]</a></h3>
+<ul>
+<li>Score spacing is now configurable (View menu).</li>
+<li>Application text size can now be adjusted (View &gt; Interface size).</li>
+<li>Auto clefs: staves change clef with the music to spare ledger lines (Part editor &gt; Clef strategy).</li>
+<li>Octave lines: 8va, 8vb, 15ma and 15mb take over where clefs alone leave too many ledger lines.</li>
+<li>Multi-project editing: up to ten projects open at once, in tabs (File &gt; Projects).</li>
+<li>The user guide now has a glossary of unfamiliar terms or meanings (Help &gt; User guide).</li>
+<li>Score can now be scrolled sideways, panned and zoomed via trackpad and mouse.</li>
+</ul>
+
+<h3 id="162--improved"><a class="anchor-mark" href="#162--improved">§</a> Improved <a href="index.html#toc-changelog--162--improved" class="toc-link">[TOC]</a></h3>
+<ul>
+<li>Editor lists and generator tab bars are easier to scroll sideways.</li>
+<li>The score zoom slider now zooms around the selection.</li>
+<li>Octave-transposing instruments now default to octave clefs.</li>
+<li>Set and Toggle pitch go up by default, down with ⌥; a pitch toggled in is selected.</li>
+<li>Mid-measure system breaks are now rare.</li>
+<li>Audition: ⌥⇧Space plays the selection, ⌃⌘Space plays from it (filtered).</li>
+<li>Shift-click now selects everything in between, on every staff.</li>
+<li>Shift-click now selects notes by their timing, not their order.</li>
+<li>Measures paste into whichever parts match; parts empty in the copy are skipped.</li>
+<li>Copying selected voices is now permitted when some of them are empty.</li>
+<li>Dialogs and progress windows now open without flicker and block more reliably.</li>
+<li>All icons were revisited and now look sharp at any size.</li>
+<li>Icons are now more visible in the Project Structure panel when selected.</li>
+<li>The Project Structure panel is now easier to skim through.</li>
+<li>Inactive buttons are now easier to tell apart from active ones.</li>
+<li>Tuplet settings in the Cluster panel now read as a ratio (e.g. 3 : 2 sixteenths).</li>
+<li>A time signature can be set up first, then applied in one step (Measure panel).</li>
+<li>Visuals have been refined for improved ergonomics, legibility, aesthetics and flexibility.</li>
+<li>Memory usage has been reduced by up to 130 MB.</li>
+</ul>
+
+<h3 id="162--fixed"><a class="anchor-mark" href="#162--fixed">§</a> Fixed <a href="index.html#toc-changelog--162--fixed" class="toc-link">[TOC]</a></h3>
+<ul>
+<li>Clicking a system with hidden empty staves no longer selects the wrong instrument.</li>
+<li>Editor panels now lose focus when hidden.</li>
+<li>Clicking an instrument&#39;s name in the score after opening another project now selects it.</li>
+<li>Accidentals now clear noteheads in augmented unisons between adjacent voices.</li>
+<li>Rests in a lower voice no longer collide with upper-voice noteheads or with their own beams.</li>
+<li>Section names and measure numbers no longer float far above the staff.</li>
+<li>A section starting a system no longer shows its name at the end of the previous system.</li>
+<li>The main window now opens centered on the primary display from the very start.</li>
+<li>Export ABC no longer writes black as &quot;#0&quot;, which other ABC tools reject.</li>
+<li>Whole-note chords&#39; selection now spans all their notes.</li>
+<li>Accidentals no longer overlap the note before them in dense, multi-staff passages.</li>
+<li>Tuplet brackets and their numbers no longer touch notes on the nearby staff.</li>
+<li>Quit no longer asks to discard changes that were all undone.</li>
+<li>Tuplet brackets now span the full width of their notes and rests.</li>
+<li>Delayed Editor edits, such as typing, can no longer result in lost or misplaced data.</li>
+<li>A second voice&#39;s rests no longer hide behind the first voice&#39;s; each can be clicked.</li>
+<li>Tuplet brackets no longer stand too low under chords, nor cut into them from above.</li>
+<li>Scroll bars no longer overlap list content.</li>
+<li>Time signatures&#39; numbers are now centred on each other (e.g. 10 over 4).</li>
+<li>Fit selection is now unavailable when nothing is selected in the score.</li>
+<li>The Note editor now shows the correct instrument range.</li>
+<li>Erroneous tuba transposition was removed.</li>
+</ul>
+
+<h2 id="161"><a class="anchor-mark" href="#161">§</a> 1.6.1 <a href="index.html#toc-changelog--161" class="toc-link">[TOC]</a></h2>
+
+<h3 id="161--new"><a class="anchor-mark" href="#161--new">§</a> New <a href="index.html#toc-changelog--161--new" class="toc-link">[TOC]</a></h3>
+<ul>
+<li>Set duration and Set duration in place: one keystroke per value, Whole to 64th.</li>
+<li>Audition menu: play all, the selection, or from it; ⇧⌘Space picks the mode; stop in place.</li>
+<li>Insert before / after (⌥⌘↩ / ⌃⌘↩): a cluster, measure, section or part beside the selected one.</li>
+<li>Overgrow and Shrink in place — duration steps that don&#39;t shift the following music.</li>
+<li>Set pitches and build or refine chords by note letter; pitch commands reorganized.</li>
+<li>Tie and Untie the selected notes (⌃= / ⌃⌥=).</li>
+<li>New instruments: French horn (single), Soprano, Alto, Tenor, Bass; new choir ensembles.</li>
+</ul>
+
+<h3 id="161--improved"><a class="anchor-mark" href="#161--improved">§</a> Improved <a href="index.html#toc-changelog--161--improved" class="toc-link">[TOC]</a></h3>
+<ul>
+<li>Nudging always crosses measure and section boundaries; the Nudge mode is retired.</li>
+<li>Previous / next sibling now continue into the next measure or section; &quot;(force)&quot; items retired.</li>
+<li>Entered pitch, duration, rest/note choice and instrument survive undo, redo and project changing.</li>
+<li>Transposing or resizing a single note sets the pitch or duration of the next one added.</li>
+<li>Refactor base score logic to improve tuplet handling and codebase maintainability.</li>
+<li>Notes added to existing chords no longer intermix with the original ones.</li>
+<li>A new part takes the last instrument chosen, or Piano; never a nameless part.</li>
+<li>Choosing an instrument or a tuplet duration takes effect at once, without a one-second wait.</li>
+<li>Audio renders up to ~4x faster on dense scores: playback starts up to 2x sooner, WAV export 2-4x.</li>
+<li>Notes end at their written length, for a crisper sound.</li>
+</ul>
+
+<h3 id="161--fixed"><a class="anchor-mark" href="#161--fixed">§</a> Fixed <a href="index.html#toc-changelog--161--fixed" class="toc-link">[TOC]</a></h3>
+<ul>
+<li>Fix tenor and contrabass clefs rendering, display and export.</li>
+<li>Transposed notes stay within C0 to G9; a note that would leave that range stays where it is.</li>
+<li>A pitch transposition or scaling that changes nothing no longer records an undo step.</li>
+<li>Scale intervals moves pitches again, and consolidates a selection of clusters.</li>
+<li>Export ABC no longer writes ties that lead nowhere.</li>
+<li>A tuplet&#39;s first note that outgrows its tuplet now resets to a plain beat, with no leftover dot.</li>
+<li>Single-note tuplets no longer crash the score display; they show the number only, no bracket.</li>
+<li>Automatic line breaks inside beamed notes no longer crash the score display.</li>
+<li>Rests in a second voice no longer go missing when they make the measure too long.</li>
+<li>Violin&#39;s F4 (MIDI 65) was silent.</li>
+<li>Eleven more silent notes, across Vibraphone, Bass guitar, Flute, Viola, Harp and Harpsichord.</li>
+<li>Progress windows no longer open too narrow on a secondary display.</li>
+<li>Playback never stopped when the score or selection ended with a rest.</li>
+</ul>
+
+<h2 id="160"><a class="anchor-mark" href="#160">§</a> 1.6.0 <a href="index.html#toc-changelog--160" class="toc-link">[TOC]</a></h2>
+
+<h3 id="160--new"><a class="anchor-mark" href="#160--new">§</a> New <a href="index.html#toc-changelog--160--new" class="toc-link">[TOC]</a></h3>
+<ul>
+<li>Engine version shown in the Multiline progress dialog and Info sheet.</li>
+<li>With the nudge lock off, measures nudge across section boundaries.</li>
+</ul>
+
+<h3 id="160--improved"><a class="anchor-mark" href="#160--improved">§</a> Improved <a href="index.html#toc-changelog--160--improved" class="toc-link">[TOC]</a></h3>
+<ul>
+<li>Multiline Generator ~11x faster.</li>
+<li>Metric Placement rebuilt: weighs syncopation, beat division and preparation; all beats treated alike.</li>
+<li>Seeds saved with earlier versions may produce different music.</li>
+<li>Measures copy and paste whole, across all parts, time signature included.</li>
+<li>Larger text in prompts, progress windows and the Project/Section fields.</li>
+<li>Hovering the score shows an element at once, faintly, and leaves selected ones alone.</li>
+<li>Selected elements show solid, with the music under them clearly visible.</li>
+<li>Templates, the startup project and the Multiline Generator&#39;s presets remade for the current engine.</li>
+</ul>
+
+<h3 id="160--fixed"><a class="anchor-mark" href="#160--fixed">§</a> Fixed <a href="index.html#toc-changelog--160--fixed" class="toc-link">[TOC]</a></h3>
+<ul>
+<li>Pasting a measure before/after grew one part only, breaking the layout.</li>
+<li>Pasted measures lost their time signature.</li>
+<li>Wrong accidentals where two voices share a staff.</li>
+<li>A measure inserted before a wider one showed its width until reload.</li>
+<li>Prompt dialogs dropped their last line of text.</li>
+<li>Selecting measures across several parts could crash the app.</li>
+<li>Deleting adjacent elements left the Project selected.</li>
+<li>Cut was offered on a section&#39;s only measure.</li>
+<li>A nudge that moved nothing still added an undo step.</li>
+<li>Deleting measures across sections could leave a section empty.</li>
+<li>Nudging same-name instruments (e.g., two violins) misbehaved, and sections disagreed on their order.</li>
+<li>Range selection in some older projects also picked a stray element, pages away.</li>
+<li>Selecting in the score no longer sends the view to another page.</li>
+<li>Every selected element stays highlighted, across page turns, edits and undo.</li>
+<li>The selection is hidden during playback and comes back, in view, when playback stops.</li>
+<li>Selecting in the score, including a part&#39;s name or a right-click, no longer scrolls the score.</li>
+<li>Fit Selection and Fit Width go to the selection&#39;s page first.</li>
+<li>Fitting the selection zooms out until all of it shows, e.g. a part&#39;s name on every system.</li>
+<li>During playback, the score keeps every sounding note in view, zooming out if needed.</li>
+<li>An edit that moves the selection to another page now follows it there and brings it into view.</li>
+<li>The Multiline Generator&#39;s settings no longer crash when its presets folder holds other files.</li>
+</ul>
+
+<h2 id="159"><a class="anchor-mark" href="#159">§</a> 1.5.9 <a href="index.html#toc-changelog--159" class="toc-link">[TOC]</a></h2>
+
+<h3 id="159--new"><a class="anchor-mark" href="#159--new">§</a> New <a href="index.html#toc-changelog--159--new" class="toc-link">[TOC]</a></h3>
+<ul>
+<li>Multiline Generator rebuilt as a standalone engine: 2-3x faster, and more stable.</li>
+<li>Seeded randomness: repeat a generation exactly, or explore variants you can return to.</li>
+<li>Two new Multiline parameters: Metric Placement and Voice Cohesion.</li>
+<li>Diatonic transposition, alongside the chromatic one.</li>
+<li>Fixed-interval shortcuts: octave, fifth, third (diatonic) and semitone (chromatic).</li>
+<li>Longer / shorter duration on <code>⌘]</code> and <code>⌘[</code>.</li>
+<li>Transposition now reaches a single note inside a chord.</li>
+<li>Walk the score hierarchy from the keyboard: parent, first child, previous and next sibling.</li>
+<li>Double-dotted durations are available again.</li>
+<li>The first generator is preselected when a project opens.</li>
+<li>Macros menu reorganized; one-keystroke commands grouped under &quot;Time savers&quot;.</li>
+</ul>
+
+<h3 id="159--improved"><a class="anchor-mark" href="#159--improved">§</a> Improved <a href="index.html#toc-changelog--159--improved" class="toc-link">[TOC]</a></h3>
+<ul>
+<li>The project structure panel refreshes what changed, instead of rebuilding the whole tree.</li>
+<li>macOS shortcuts moved off chords the system and its text fields already claim.</li>
+<li>Copy, cut and paste work in text fields again.</li>
+<li>Larger, consistent text in dialogs, editor panels and generator configuration.</li>
+<li>Keys no longer alter a focused control by accident.</li>
+</ul>
+
+<h3 id="159--fixed"><a class="anchor-mark" href="#159--fixed">§</a> Fixed <a href="index.html#toc-changelog--159--fixed" class="toc-link">[TOC]</a></h3>
+<ul>
+<li>Playback hung when started on a note tied from an earlier one.</li>
+<li>Undo restored the wrong selection, or none at all.</li>
+<li>Rectangular selection behaved unintuitively once it crossed a measure.</li>
+<li>Macros ignored multiple selection, acting on one element only.</li>
+<li>Notes colliding on the same pitch behaved differently by route, and could crash unpredictably.</li>
+<li>Pitches were an octave off where an accidental crossed an octave boundary.</li>
+<li>Adding an element on another page left it unhighlighted, and did not turn the page.</li>
+<li>Turning pages stranded a selection border and dropped the highlight.</li>
+<li>The editor offered dots that cannot be written.</li>
+<li>A major overhaul of a significant portion of the codebase, correcting long-standing errors.</li>
+</ul>
+
+
+      </article>
+      <nav class="docs-pager" aria-label="Previous and next">
+<a href="supporting-workflows.html" rel="prev"><span>Previous</span> Supporting Workflows</a>
+<a href="glossary.html" rel="next"><span>Next</span> Glossary</a>
+      </nav>
+    </main>
+  </div>
+
+  <footer class="docs-foot">
+    <a href="../index.html">← Back to sonatum.ai</a>
+    <a href="changelog.md">This page in Markdown</a>
+    <a href="../llms-full.txt">The whole guide as text</a>
+  </footer>
+</body>
+</html>
